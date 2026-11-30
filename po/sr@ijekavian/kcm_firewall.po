@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-11-30 01:03+0000\n"
 "PO-Revision-Date: 2026-10-04 12:24+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -670,7 +670,7 @@ msgstr "Стварање новог правила заштитног зида"
 msgid "Edit Firewall Rule"
 msgstr "Уређивање правила заштитног зида"
 
-#: ui/main.qml:175 ui/main.qml:295 ui/main.qml:435
+#: ui/main.qml:175 ui/main.qml:437
 #, kde-format
 msgid "Please restart plasma firewall, the backend disconnected."
 msgstr "Поново покрените плазма заштитни зид, позадина је прекинула везу."
@@ -696,59 +696,74 @@ msgid "Save"
 msgstr "Сачувај"
 
 #: ui/main.qml:243
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Firewall type:"
+msgctxt "@label:listbox"
 msgid "Firewall type:"
 msgstr "Тип заштитног зида:"
 
-#: ui/main.qml:251
+#: ui/main.qml:252
 #, kde-format
 msgctxt "@info"
 msgid "Firewall version: %1"
 msgstr "Верзија заштитног зида: %1"
 
-#: ui/main.qml:257
-#, kde-format
+#: ui/main.qml:258
+#, fuzzy, kde-format
+#| msgid "Default Incoming Policy:"
+msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
 msgstr "Подразумијевана долазна смјерница:"
 
-#: ui/main.qml:258
-#, kde-format
+#: ui/main.qml:259
+#, fuzzy, kde-format
+#| msgid "Default Outgoing Policy:"
+msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
 msgstr "Подразумијевана одлазна смјерница:"
 
+#: ui/main.qml:295
+#, fuzzy, kde-format
+#| msgid "Please restart plasma firewall, the backend disconnected."
+msgctxt "@info:status"
+msgid "Please restart plasma firewall, the backend disconnected."
+msgstr "Поново покрените плазма заштитни зид, позадина је прекинула везу."
+
 #: ui/main.qml:307
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Error changing policy: %1"
+msgctxt "@info:status"
 msgid "Error changing policy: %1"
 msgstr "Грешка при промјени смјернице: %1"
 
-#: ui/main.qml:425
+#: ui/main.qml:427
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit Rule"
 msgstr "Уреди правило"
 
-#: ui/main.qml:446
+#: ui/main.qml:448
 #, kde-format
 msgid "Error removing rule: %1"
 msgstr "Грешка при уклањању правила: %1"
 
-#: ui/main.qml:452
+#: ui/main.qml:454
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove Rule"
 msgstr "Уклони правило"
 
-#: ui/main.qml:482
+#: ui/main.qml:484
 #, kde-format
 msgid "Firewall is disabled"
 msgstr "Заштитни зид је искључен"
 
-#: ui/main.qml:482
+#: ui/main.qml:484
 #, kde-format
 msgid "No firewall rules have been added"
 msgstr "Није додато ниједно правило заштитног зида"
 
-#: ui/main.qml:484
+#: ui/main.qml:486
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Click the <interface>Add Rule…</interface> button to add one"
@@ -756,13 +771,13 @@ msgstr ""
 "Кликните на дугме <interface>Додај правило…</interface> да бисте додали "
 "правило"
 
-#: ui/main.qml:485
+#: ui/main.qml:487
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Click switch above to enable it"
 msgstr "Кликните на прекидач изнад да бисте га укључили"
 
-#: ui/main.qml:493
+#: ui/main.qml:495
 #, kde-format
 msgid "Please install a firewall, such as ufw or firewalld"
 msgstr "Инсталирајте заштитни зид, нпр. ufw или firewalld"

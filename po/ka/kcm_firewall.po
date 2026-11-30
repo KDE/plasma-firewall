@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"POT-Creation-Date: 2026-11-30 01:03+0000\n"
 "PO-Revision-Date: 2026-10-01 06:09+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -672,7 +672,7 @@ msgstr "ბრანდმაუერის ახალი წესის შ
 msgid "Edit Firewall Rule"
 msgstr "ბრანდმაუერის წესის ჩასწორება"
 
-#: ui/main.qml:175 ui/main.qml:295 ui/main.qml:435
+#: ui/main.qml:175 ui/main.qml:437
 #, kde-format
 msgid "Please restart plasma firewall, the backend disconnected."
 msgstr "გადატვირთეთ Plasma firewall, უკანბოლო გაითიშა."
@@ -698,59 +698,74 @@ msgid "Save"
 msgstr "შენახვა"
 
 #: ui/main.qml:243
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Firewall type:"
+msgctxt "@label:listbox"
 msgid "Firewall type:"
 msgstr "ბრანდმაუერის ტიპი:"
 
-#: ui/main.qml:251
+#: ui/main.qml:252
 #, kde-format
 msgctxt "@info"
 msgid "Firewall version: %1"
 msgstr "ბრანდმაუერის ვერსია: %1"
 
-#: ui/main.qml:257
-#, kde-format
+#: ui/main.qml:258
+#, fuzzy, kde-format
+#| msgid "Default Incoming Policy:"
+msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
 msgstr "შემომავალი პაკეტების ნაგულისხმევი წესი:"
 
-#: ui/main.qml:258
-#, kde-format
+#: ui/main.qml:259
+#, fuzzy, kde-format
+#| msgid "Default Outgoing Policy:"
+msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
 msgstr "გამავალი პაკეტების ნაგულისხმევი წესი:"
 
+#: ui/main.qml:295
+#, fuzzy, kde-format
+#| msgid "Please restart plasma firewall, the backend disconnected."
+msgctxt "@info:status"
+msgid "Please restart plasma firewall, the backend disconnected."
+msgstr "გადატვირთეთ Plasma firewall, უკანბოლო გაითიშა."
+
 #: ui/main.qml:307
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Error changing policy: %1"
+msgctxt "@info:status"
 msgid "Error changing policy: %1"
 msgstr "წესის ცვლილების შეცდომა: %1"
 
-#: ui/main.qml:425
+#: ui/main.qml:427
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit Rule"
 msgstr "წესის ჩასწორება"
 
-#: ui/main.qml:446
+#: ui/main.qml:448
 #, kde-format
 msgid "Error removing rule: %1"
 msgstr "წესის წაშლის შეცდომა: %1"
 
-#: ui/main.qml:452
+#: ui/main.qml:454
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove Rule"
 msgstr "წესის წაშლა"
 
-#: ui/main.qml:482
+#: ui/main.qml:484
 #, kde-format
 msgid "Firewall is disabled"
 msgstr "ბრანდმაუერი გამორთულია"
 
-#: ui/main.qml:482
+#: ui/main.qml:484
 #, kde-format
 msgid "No firewall rules have been added"
 msgstr "ბრანდმაუერის წესები დამატებული არაა"
 
-#: ui/main.qml:484
+#: ui/main.qml:486
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Click the <interface>Add Rule…</interface> button to add one"
@@ -758,13 +773,13 @@ msgstr ""
 "ახალი წესის დასამატებლად <interface>წესის დამატების...</interface> ღილაკზე "
 "დააწკაპუნეთ"
 
-#: ui/main.qml:485
+#: ui/main.qml:487
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Click switch above to enable it"
 msgstr "ჩასართავად ზემოთ გადასართველზე დააწკაპუნეთ"
 
-#: ui/main.qml:493
+#: ui/main.qml:495
 #, kde-format
 msgid "Please install a firewall, such as ufw or firewalld"
 msgstr "დააყენეთ ბრანდმაუერის პროგრამა, მაგ. uwf an firewalld"
