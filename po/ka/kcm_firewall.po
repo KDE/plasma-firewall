@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 01:03+0000\n"
-"PO-Revision-Date: 2026-10-01 06:09+0200\n"
+"PO-Revision-Date: 2026-11-30 07:10+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -31,7 +31,7 @@ msgstr "Temuri.doghonadze@gmail.com"
 #: backends/firewalld/firewalldclient.cpp:601 backends/ufw/ufwclient.cpp:701
 #, kde-format
 msgid "Error fetching information from the firewall."
-msgstr "ბრანდმაუერიდან ინფორმაციის გამოთხოვის შეცდომა."
+msgstr "ქსელური ეკრანიდან ინფორმაციის გამოთხოვის შეცდომა."
 
 #: backends/firewalld/firewalldjob.cpp:173
 #, kde-format
@@ -151,7 +151,7 @@ msgstr ""
 #: backends/ufw/ufwclient.cpp:268
 #, kde-format
 msgid "Error fetching firewall logs: %1"
-msgstr "ბრანდმაუერის ჟურნალის გამოთხოვის შეცდომა: %1"
+msgstr "ქსელური ეკრანის ჟურნალის გამოთხოვის შეცდომა: %1"
 
 #: backends/ufw/ufwclient.cpp:608 core/firewallclient.cpp:76
 #, kde-format
@@ -462,7 +462,7 @@ msgstr "CUPS"
 #: ui/AdvancedRuleEdit.qml:31 ui/SimpleRuleEdit.qml:29
 #, kde-format
 msgid "Policy:"
-msgstr "წესები:"
+msgstr "პოლიტიკა:"
 
 #: ui/AdvancedRuleEdit.qml:42 ui/SimpleRuleEdit.qml:40
 #, kde-format
@@ -559,12 +559,12 @@ msgstr "ნებისმიერი IP მისამართი"
 #: ui/LogsView.qml:16
 #, kde-format
 msgid "Firewall Logs"
-msgstr "ბრანდმაუერის ჟურნალი"
+msgstr "ქსელური ეკრანის ჟურნალი"
 
 #: ui/LogsView.qml:26
 #, kde-format
 msgid "There are currently no firewall log entries"
-msgstr "ბრანდმაუერის ჟურნალში ამჟამად ჩანაწერები არ არსებობს"
+msgstr "ქსელური ეკრანის ჟურნალში ამჟამად ჩანაწერები არ არსებობს"
 
 #: ui/LogsView.qml:37
 #, kde-format
@@ -636,7 +636,7 @@ msgstr "გამორთულია"
 #: ui/main.qml:95
 #, kde-format
 msgid "The firewall application, please install %1"
-msgstr "ბრანდმაუერის პროგრამა. დააყენეთ %1"
+msgstr "ქსელური ეკრანის პროგრამა. დააყენეთ %1"
 
 #: ui/main.qml:109
 #, kde-format
@@ -655,22 +655,22 @@ msgstr ""
 #: ui/main.qml:116
 #, kde-format
 msgid "Error enabling firewall: %1"
-msgstr "ბრანდმაუერის ჩართვის შეცდომა: %1"
+msgstr "ქსელური ეკრანის ჩართვის შეცდომა: %1"
 
 #: ui/main.qml:117
 #, kde-format
 msgid "Error disabling firewall: %1"
-msgstr "ბრანდმაუერის გამორთვის შეცდომა: %1"
+msgstr "ქსელური ეკრანის გამორთვის შეცდომა: %1"
 
 #: ui/main.qml:152
 #, kde-format
 msgid "Create A New Firewall Rule"
-msgstr "ბრანდმაუერის ახალი წესის შექმნა"
+msgstr "ქსელური ეკრანის ახალი წესის შექმნა"
 
 #: ui/main.qml:152
 #, kde-format
 msgid "Edit Firewall Rule"
-msgstr "ბრანდმაუერის წესის ჩასწორება"
+msgstr "ქსელური ეკრანის წესის ჩასწორება"
 
 #: ui/main.qml:175 ui/main.qml:437
 #, kde-format
@@ -698,45 +698,40 @@ msgid "Save"
 msgstr "შენახვა"
 
 #: ui/main.qml:243
-#, fuzzy, kde-format
-#| msgid "Firewall type:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Firewall type:"
-msgstr "ბრანდმაუერის ტიპი:"
+msgstr "ქსელური ეკრანის ტიპი:"
 
 #: ui/main.qml:252
 #, kde-format
 msgctxt "@info"
 msgid "Firewall version: %1"
-msgstr "ბრანდმაუერის ვერსია: %1"
+msgstr "ქსელური ეკრანის ვერსია: %1"
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Default Incoming Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
-msgstr "შემომავალი პაკეტების ნაგულისხმევი წესი:"
+msgstr "შემომავალი პაკეტების ნაგულისხმევი პოლიტიკა:"
 
 #: ui/main.qml:259
-#, fuzzy, kde-format
-#| msgid "Default Outgoing Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
-msgstr "გამავალი პაკეტების ნაგულისხმევი წესი:"
+msgstr "გამავალი პაკეტების ნაგულისხმევი პოლიტიკა:"
 
 #: ui/main.qml:295
-#, fuzzy, kde-format
-#| msgid "Please restart plasma firewall, the backend disconnected."
+#, kde-format
 msgctxt "@info:status"
 msgid "Please restart plasma firewall, the backend disconnected."
 msgstr "გადატვირთეთ Plasma firewall, უკანბოლო გაითიშა."
 
 #: ui/main.qml:307
-#, fuzzy, kde-format
-#| msgid "Error changing policy: %1"
+#, kde-format
 msgctxt "@info:status"
 msgid "Error changing policy: %1"
-msgstr "წესის ცვლილების შეცდომა: %1"
+msgstr "პოლიტიკის ცვლილების შეცდომა: %1"
 
 #: ui/main.qml:427
 #, kde-format
@@ -758,12 +753,12 @@ msgstr "წესის წაშლა"
 #: ui/main.qml:484
 #, kde-format
 msgid "Firewall is disabled"
-msgstr "ბრანდმაუერი გამორთულია"
+msgstr "ქსელური ეკრანი გამორთულია"
 
 #: ui/main.qml:484
 #, kde-format
 msgid "No firewall rules have been added"
-msgstr "ბრანდმაუერის წესები დამატებული არაა"
+msgstr "ქსელური ეკრანის წესები დამატებული არაა"
 
 #: ui/main.qml:486
 #, kde-kuit-format
@@ -782,7 +777,7 @@ msgstr "ჩასართავად ზემოთ გადასართ�
 #: ui/main.qml:495
 #, kde-format
 msgid "Please install a firewall, such as ufw or firewalld"
-msgstr "დააყენეთ ბრანდმაუერის პროგრამა, მაგ. uwf an firewalld"
+msgstr "დააყენეთ ქსელური ეკრანის პროგრამა, მაგ. uwf an firewalld"
 
 #: ui/PortTextField.qml:11
 #, kde-format
@@ -802,12 +797,12 @@ msgstr "ყველა პაკეტი"
 #: ui/RuleEdit.qml:54 ui/RuleEdit.qml:61
 #, kde-format
 msgid "The default incoming policy is already '%1'."
-msgstr "შემომავალი პაკეტების ნაგულისხმევი წესი უკვე %1-ა."
+msgstr "შემომავალი პაკეტების ნაგულისხმევი პოლიტიკა უკვე %1-ა."
 
 #: ui/RuleEdit.qml:55 ui/RuleEdit.qml:62
 #, kde-format
 msgid "The default outgoing policy is already '%1'."
-msgstr "გამავალი პაკეტების ნაგულისხმევი წესი უკვე %1-ა."
+msgstr "გამავალი პაკეტების ნაგულისხმევი პოლიტიკა უკვე %1-ა."
 
 #: ui/RuleEdit.qml:72
 #, kde-format

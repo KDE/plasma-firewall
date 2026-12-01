@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 01:03+0000\n"
-"PO-Revision-Date: 2026-10-01 09:30+0200\n"
+"PO-Revision-Date: 2026-11-30 09:18+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -702,8 +702,7 @@ msgid "Save"
 msgstr "Desa"
 
 #: ui/main.qml:243
-#, fuzzy, kde-format
-#| msgid "Firewall type:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Firewall type:"
 msgstr "Tipus de tallafoc:"
@@ -715,29 +714,25 @@ msgid "Firewall version: %1"
 msgstr "Versió del tallafoc: %1"
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Default Incoming Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
 msgstr "Política predeterminada d'entrada:"
 
 #: ui/main.qml:259
-#, fuzzy, kde-format
-#| msgid "Default Outgoing Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
 msgstr "Política predeterminada de sortida:"
 
 #: ui/main.qml:295
-#, fuzzy, kde-format
-#| msgid "Please restart plasma firewall, the backend disconnected."
+#, kde-format
 msgctxt "@info:status"
 msgid "Please restart plasma firewall, the backend disconnected."
 msgstr "Reinicieu el tallafoc del Plasma, el dorsal s'ha desconnectat."
 
 #: ui/main.qml:307
-#, fuzzy, kde-format
-#| msgid "Error changing policy: %1"
+#, kde-format
 msgctxt "@info:status"
 msgid "Error changing policy: %1"
 msgstr "Error en canviar la política: %1"

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcm_firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 01:03+0000\n"
-"PO-Revision-Date: 2026-10-01 14:14+0300\n"
+"PO-Revision-Date: 2026-11-30 09:19+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -702,8 +702,7 @@ msgid "Save"
 msgstr "Зберегти"
 
 #: ui/main.qml:243
-#, fuzzy, kde-format
-#| msgid "Firewall type:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Firewall type:"
 msgstr "Тип брандмауера:"
@@ -715,30 +714,26 @@ msgid "Firewall version: %1"
 msgstr "Версія брандмауера: %1"
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Default Incoming Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
 msgstr "Типові правила для вхідних:"
 
 #: ui/main.qml:259
-#, fuzzy, kde-format
-#| msgid "Default Outgoing Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
 msgstr "Типові правила для вихідних:"
 
 #: ui/main.qml:295
-#, fuzzy, kde-format
-#| msgid "Please restart plasma firewall, the backend disconnected."
+#, kde-format
 msgctxt "@info:status"
 msgid "Please restart plasma firewall, the backend disconnected."
 msgstr ""
 "Будь ласка, перезапустіть брандмауер Плазми — модуль обробки від'єднано."
 
 #: ui/main.qml:307
-#, fuzzy, kde-format
-#| msgid "Error changing policy: %1"
+#, kde-format
 msgctxt "@info:status"
 msgid "Error changing policy: %1"
 msgstr "Помилка під час спроби змінити правила: %1"
