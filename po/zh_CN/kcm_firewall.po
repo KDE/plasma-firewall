@@ -692,8 +692,7 @@ msgid "Save"
 msgstr "保存"
 
 #: ui/main.qml:243
-#, fuzzy, kde-format
-#| msgid "Firewall type:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Firewall type:"
 msgstr "防火墙类型："
@@ -705,29 +704,25 @@ msgid "Firewall version: %1"
 msgstr "防火墙版本：%1"
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Default Incoming Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
 msgstr "默认传入策略："
 
 #: ui/main.qml:259
-#, fuzzy, kde-format
-#| msgid "Default Outgoing Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
 msgstr "默认传出策略："
 
 #: ui/main.qml:295
-#, fuzzy, kde-format
-#| msgid "Please restart plasma firewall, the backend disconnected."
+#, kde-format
 msgctxt "@info:status"
 msgid "Please restart plasma firewall, the backend disconnected."
-msgstr "请重新启动 Plasma 防火墙，后端程序已经断开连接。"
+msgstr "请重新启动 Plasma 防火墙，后端程序已断开连接。"
 
 #: ui/main.qml:307
-#, fuzzy, kde-format
-#| msgid "Error changing policy: %1"
+#, kde-format
 msgctxt "@info:status"
 msgid "Error changing policy: %1"
 msgstr "更改策略时出错： %1"
