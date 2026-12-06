@@ -58,10 +58,12 @@ class UFWFrontend(ufw.frontend.UFWFrontend):
             self.backend._is_enabled = self.backend.is_enabled
 
 
-def localizeUfw():
+def localizeUfw(check_active):
     # Ref: http://code.google.com/p/ufw-frontends/issues/detail?id=19
     locale.setlocale(locale.LC_ALL, 'C')
-    gettext.install(ufw.common.programName)
+    # Rule operations that check the live status parse UFW's status line.
+    languages = ['C'] if check_active else None
+    gettext.translation(ufw.common.programName, languages=languages, fallback=True).install()
 
 #define looad descriptions file
 # descrsChanged=False
@@ -144,10 +146,6 @@ def loadDefaultSettings(ufw):
                     ufw.backend.set_default(ufw.backend.files['defaults'], 'IPT_MODULES', '"' + value + '"')
     except Exception as e:
         return
-
-# Localise UFW, and init the 'frontend'
-localizeUfw()
-ufw=UFWFrontend(False)
 
 def getProtocol(rule):
     """Determine protocol of rule.
@@ -497,12 +495,20 @@ def main():
 #                                     "update=", "updateDescr=", "remove=", "move=", "reset", "modules", "setModules=", "clearRules"])
         opts, args = getopt.getopt(sys.argv[1:], "hse:df:la:u:U:r:m:tiI:x",
                                    ["help", "status", "setEnabled=", "defaults", "setDefaults=", "list", "add=",
-                                    "update=", "remove=", "move=", "reset", "modules", "setModules=", "clearRules"])
+                                    "update=", "remove=", "move=", "reset", "modules", "setModules=", "clearRules", "check-active"])
     except getopt.GetoptError as err:
         # print help information and exit:
         print >> sys.stderr, str(err) # will print something like "option -a not recognized"
         usage()
         sys.exit(1)
+
+    check_active = ('--check-active', '') in opts
+    localizeUfw(check_active)
+    ufw = UFWFrontend(False)
+    # UFW can apply its rules without an active systemd unit. If it is configured
+    # to be enabled, reject changes when its live chains were stopped externally.
+    if check_active and ufw.backend._is_enabled() and ufw.get_status().partition('\n')[0] != 'Status: active':
+        sys.exit('ERROR: UFW is not active.')
 #     loadDescriptions()
     returnXml = False
     xmlOut = io.StringIO()
@@ -543,7 +549,7 @@ def main():
             setModules(ufw, a)
         elif o in ("-x", "--clearRules"):
             clearRules(ufw)
-        else:
+        elif o != '--check-active':
             usage()
 #     saveDescriptions()
     if returnXml:

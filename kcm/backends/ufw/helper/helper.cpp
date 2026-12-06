@@ -289,7 +289,7 @@ ActionReply Helper::addRules(const QVariantMap &args, const QString &cmd)
         reply.setErrorDescription(i18n("Invalid argument passed to add Rules"));
         return reply;
     }
-    QStringList cmdArgs;
+    QStringList cmdArgs{QStringLiteral("--check-active")};
 
     for (int i = 0; i < count; ++i) {
         cmdArgs << "--add=" + args["xml" + QString::number(i)].toString();
@@ -303,7 +303,7 @@ ActionReply Helper::addRules(const QVariantMap &args, const QString &cmd)
 ActionReply Helper::removeRule(const QVariantMap &args, const QString &cmd)
 {
     checkFolder();
-    return run({"--remove=" + args["index"].toString()}, {"--list"}, cmd);
+    return run({QStringLiteral("--check-active"), "--remove=" + args["index"].toString()}, {"--list"}, cmd);
 }
 
 ActionReply Helper::moveRule(const QVariantMap &args, const QString &cmd)

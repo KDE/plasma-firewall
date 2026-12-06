@@ -112,19 +112,12 @@ KJob *FirewallClient::addRule(Rule *rule)
         return nullptr;
     }
 
-    if (!m_currentBackend->isCurrentlyLoaded()) {
-        return nullptr;
-    }
-
     return m_currentBackend->addRule(rule);
 }
 
 KJob *FirewallClient::removeRule(int index)
 {
     if (!m_currentBackend) {
-        return nullptr;
-    }
-    if (!m_currentBackend->isCurrentlyLoaded()) {
         return nullptr;
     }
     return m_currentBackend->removeRule(index);

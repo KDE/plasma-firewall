@@ -147,6 +147,10 @@ Rule *FirewalldClient::ruleAt(int index)
 }
 KJob *FirewalldClient::addRule(Rule *rule)
 {
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+
     if (rule == nullptr) {
         qWarning() << "Invalid rule";
         return nullptr;
@@ -176,6 +180,10 @@ KJob *FirewalldClient::addRule(Rule *rule)
 
 KJob *FirewalldClient::removeRule(int index)
 {
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+
     QVariantList dbusArgs = buildRule(ruleAt(index));
     // FirewalldJob *job = new FirewalldJob("removeRule", dbusArgs);
     FirewalldJob *job = ruleAt(index)->simplified() ? new FirewalldJob("removeService", dbusArgs, FirewalldJob::SIMPLIFIEDRULE) : // if true simplie interface
