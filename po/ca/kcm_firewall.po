@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-12 03:40+0000\n"
+"POT-Creation-Date: 2026-12-08 03:24+0000\n"
 "PO-Revision-Date: 2026-09-01 19:28+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -31,7 +31,7 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "txemaq@gmail.com"
 
-#: backends/firewalld/firewalldclient.cpp:600 backends/ufw/ufwclient.cpp:697
+#: backends/firewalld/firewalldclient.cpp:608 backends/ufw/ufwclient.cpp:697
 #, kde-format
 msgid "Error fetching information from the firewall."
 msgstr "Error en recuperar informació del tallafoc."
