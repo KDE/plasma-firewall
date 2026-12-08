@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:03+0000\n"
+"POT-Creation-Date: 2026-12-08 01:03+0000\n"
 "PO-Revision-Date: 2026-11-21 17:19+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -29,7 +29,7 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "pvidalis@gmail.com"
 
-#: backends/firewalld/firewalldclient.cpp:601 backends/ufw/ufwclient.cpp:701
+#: backends/firewalld/firewalldclient.cpp:609 backends/ufw/ufwclient.cpp:701
 #, kde-format
 msgid "Error fetching information from the firewall."
 msgstr "Σφάλμα κατά την ανάκτηση πληροφοριών από το τείχος προστασίας."

@@ -1,0 +1,824 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_firewall\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-08 01:03+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: backends/firewalld/firewalldclient.cpp:609 backends/ufw/ufwclient.cpp:701
+#, kde-format
+msgid "Error fetching information from the firewall."
+msgstr "Fayrvoll maʼlumotlarini olişda xatolik."
+
+#: backends/firewalld/firewalldjob.cpp:173
+#, kde-format
+msgid "firewalld saving (runtime to permanent)"
+msgstr "firewalld saqlamoqda (vaqtinçalikdan doimiyga)"
+
+#: backends/firewalld/firewalldjob.cpp:197
+#, kde-format
+msgid "firewalld saving"
+msgstr "firewalld saqlamoqda"
+
+#: backends/firewalld/firewalldjob.cpp:197
+#, kde-format
+msgid "firewalld %1"
+msgstr "firewalld %1"
+
+#: backends/firewalld/queryrulesfirewalldjob.cpp:50
+#, kde-format
+msgid "firewalld listing rules and services"
+msgstr "firewalld qoidalar va xizmatlarni sanamoqda"
+
+#: backends/netstat/connectionsmodel.cpp:97 core/loglistmodel.cpp:96
+#, kde-format
+msgctxt "@title:column"
+msgid "Protocol"
+msgstr "Protokol"
+
+#: backends/netstat/connectionsmodel.cpp:99
+#, kde-format
+msgctxt "@title:column"
+msgid "Local address"
+msgstr "Mahalliy manzil"
+
+#: backends/netstat/connectionsmodel.cpp:101
+#, kde-format
+msgctxt "@title:column"
+msgid "Foreign address"
+msgstr "Taşqi manzil"
+
+#: backends/netstat/connectionsmodel.cpp:103
+#, kde-format
+msgctxt "@title:column"
+msgid "Status"
+msgstr "Holati"
+
+#: backends/netstat/connectionsmodel.cpp:105
+#, kde-format
+msgctxt "@title:column"
+msgid "PID"
+msgstr "PID"
+
+#: backends/netstat/connectionsmodel.cpp:107
+#, kde-format
+msgctxt "@title:column"
+msgid "Program"
+msgstr "Dastur"
+
+#: backends/netstat/connectionsmodel.cpp:115
+#, kde-format
+msgid "Failed to get connections: %1"
+msgstr "Ulanişlarni olib bölmadi: %1"
+
+#: backends/netstat/connectionsmodel.cpp:131
+#, kde-format
+msgid "Not Connected"
+msgstr "Ulanmagan"
+
+#: backends/netstat/connectionsmodel.cpp:133
+#, kde-format
+msgid "Established"
+msgstr "Örnatilgan"
+
+#: backends/netstat/connectionsmodel.cpp:135
+#, kde-format
+msgid "Listening"
+msgstr "Tinglamoqda (Listening)"
+
+#: backends/ufw/helper/helper.cpp:213
+#, kde-format
+msgid "Invalid arguments passed to the profile"
+msgstr "Profilga yaroqsiz argumentlar uzatildi"
+
+#: backends/ufw/helper/helper.cpp:243
+#, kde-format
+msgid "Error saving the profile."
+msgstr "Profilni saqlaşda xatolik."
+
+#: backends/ufw/helper/helper.cpp:267
+#, kde-format
+msgid "Invalid arguments passed to delete profile"
+msgstr "Profilni öçiriş uçun yaroqsiz argument uzatildi"
+
+#: backends/ufw/helper/helper.cpp:274
+#, kde-format
+msgid "Could not remove the profile from disk."
+msgstr "Profilni diskdan öçirib bölmadi."
+
+#: backends/ufw/helper/helper.cpp:289
+#, kde-format
+msgid "Invalid argument passed to add Rules"
+msgstr "Qoidalar qöşiş uçun yaroqsiz argument uzatildi"
+
+#: backends/ufw/helper/helper.cpp:361
+#, kde-format
+msgid "An error occurred in command '%1': %2"
+msgstr "'%1' buyruğida xatolik yuz berdi: %2"
+
+#: backends/ufw/ufwclient.cpp:161
+#, kde-format
+msgid ""
+"There was an error in the backend! Please report it.\n"
+"%1 %2"
+msgstr ""
+"Orqa fonda xatolik yuz berdi! Iltimos, bu haqda xabar bering.\n"
+"%1 %2"
+
+#: backends/ufw/ufwclient.cpp:268
+#, kde-format
+msgid "Error fetching firewall logs: %1"
+msgstr "Fayrvoll jurnallarini olişda xatolik: %1"
+
+#: backends/ufw/ufwclient.cpp:608 core/firewallclient.cpp:76
+#, kde-format
+msgid "Any"
+msgstr "Har qanday"
+
+#: core/loglistmodel.cpp:88 core/rulelistmodel.cpp:91
+#, kde-format
+msgctxt "@title:column"
+msgid "From"
+msgstr "Qayerdan"
+
+#: core/loglistmodel.cpp:90
+#, kde-format
+msgctxt "@title:column"
+msgid "Source port"
+msgstr "Manba porti"
+
+#: core/loglistmodel.cpp:92 core/rulelistmodel.cpp:93
+#, kde-format
+msgctxt "@title:column"
+msgid "To"
+msgstr "Qayerga"
+
+#: core/loglistmodel.cpp:94
+#, kde-format
+msgctxt "@title:column"
+msgid "Destination port"
+msgstr "Möljal porti"
+
+#: core/loglistmodel.cpp:98
+#, kde-format
+msgctxt "@title:column"
+msgid "Interface"
+msgstr "Interfeys"
+
+#: core/loglistmodel.cpp:100 core/rulelistmodel.cpp:89
+#, kde-format
+msgctxt "@title:column"
+msgid "Action"
+msgstr "Amal"
+
+#: core/loglistmodel.cpp:102
+#, kde-format
+msgctxt "@title:column"
+msgid "Time"
+msgstr "Vaqt"
+
+#: core/loglistmodel.cpp:104
+#, kde-format
+msgctxt "@title:column"
+msgid "Date"
+msgstr "Sana"
+
+#: core/rule.cpp:45
+#, kde-format
+msgctxt "address on interface"
+msgid "%1 on %2"
+msgstr "%2 da %1"
+
+#: core/rule.cpp:74 core/rule.cpp:164 core/rule.cpp:170
+#, kde-format
+msgid "Anywhere"
+msgstr "Har qayerdan"
+
+#: core/rule.cpp:95 core/rule.cpp:108 core/rule.cpp:125
+#, kde-format
+msgctxt "service/application name (port numbers)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: core/rule.cpp:198
+#, kde-format
+msgctxt "firewallAction incoming"
+msgid "%1 incoming"
+msgstr "%1 kiruvçi"
+
+#: core/rule.cpp:199
+#, kde-format
+msgctxt "firewallAction outgoing"
+msgid "%1 outgoing"
+msgstr "%1 çiquvçi"
+
+#: core/rule.cpp:204
+#, kde-format
+msgid "Yes"
+msgstr "Ha"
+
+#: core/rulelistmodel.cpp:95
+#, kde-format
+msgctxt "@title:column"
+msgid "IP"
+msgstr "IP"
+
+#: core/rulelistmodel.cpp:97
+#, kde-format
+msgctxt "@title:column"
+msgid "Logging"
+msgstr "Log qiliş"
+
+#: core/rulelistmodel.cpp:99
+#, kde-format
+msgctxt "@title:column"
+msgid "Comment"
+msgstr "Izoh"
+
+#: core/rulelistmodel.cpp:101
+#, kde-format
+msgctxt "@title:column"
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: core/systemdjob.cpp:51
+#, kde-format
+msgid "Invalid Call"
+msgstr "Yaroqsiz çaqiruv"
+
+#: core/types.cpp:19
+#, kde-format
+msgid "Off"
+msgstr "Öçirilgan"
+
+#: core/types.cpp:22
+#, kde-format
+msgid "Low"
+msgstr "Past"
+
+#: core/types.cpp:24
+#, kde-format
+msgid "Medium"
+msgstr "Örtaça"
+
+#: core/types.cpp:26
+#, kde-format
+msgid "High"
+msgstr "Yuqori"
+
+#: core/types.cpp:28
+#, kde-format
+msgid "Full"
+msgstr "Töliq"
+
+#: core/types.cpp:45 ui/RuleEdit.qml:37
+#, kde-format
+msgid "None"
+msgstr "Yöq"
+
+#: core/types.cpp:47
+#, kde-format
+msgid "New connections"
+msgstr "Yangi ulanişlar"
+
+#: core/types.cpp:49
+#, kde-format
+msgid "All packets"
+msgstr "Barça paketlar"
+
+#: core/types.cpp:58 ui/main.qml:27
+#, kde-format
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#: core/types.cpp:60
+#, kde-format
+msgid "Deny"
+msgstr "Rad etiş"
+
+#: core/types.cpp:62 ui/main.qml:29
+#, kde-format
+msgid "Reject"
+msgstr "Rad etiş"
+
+#: core/types.cpp:64
+#, kde-format
+msgid "Limit"
+msgstr "Çeklov"
+
+#: core/types.cpp:80
+#, kde-format
+msgid "Amule"
+msgstr "Amule"
+
+#: core/types.cpp:82
+#, kde-format
+msgid "Deluge"
+msgstr "Deluge"
+
+#: core/types.cpp:84
+#, kde-format
+msgid "KTorrent"
+msgstr "KTorrent"
+
+#: core/types.cpp:86
+#, kde-format
+msgid "Nicotine"
+msgstr "Nicotine"
+
+#: core/types.cpp:88
+#, kde-format
+msgid "qBittorrent"
+msgstr "qBittorrent"
+
+#: core/types.cpp:90
+#, kde-format
+msgid "Transmission"
+msgstr "Transmission"
+
+#: core/types.cpp:92
+#, kde-format
+msgid "ICQ"
+msgstr "ICQ"
+
+#: core/types.cpp:94
+#, kde-format
+msgid "Jabber"
+msgstr "Jabber"
+
+#: core/types.cpp:96
+#, kde-format
+msgid "Windows Live Messenger"
+msgstr "Windows Live Messenger"
+
+#: core/types.cpp:98
+#, kde-format
+msgid "Yahoo! Messenger"
+msgstr "Yahoo! Messenger"
+
+#: core/types.cpp:100
+#, kde-format
+msgid "FTP"
+msgstr "FTP"
+
+#: core/types.cpp:102
+#, kde-format
+msgid "HTTP"
+msgstr "HTTP"
+
+#: core/types.cpp:104
+#, kde-format
+msgid "Secure HTTP"
+msgstr "Xavfsiz HTTP (HTTPS)"
+
+#: core/types.cpp:106
+#, kde-format
+msgid "IMAP"
+msgstr "IMAP"
+
+#: core/types.cpp:108
+#, kde-format
+msgid "Secure IMAP"
+msgstr "Xavfsiz IMAP"
+
+#: core/types.cpp:110
+#, kde-format
+msgid "POP3"
+msgstr "POP3"
+
+#: core/types.cpp:112
+#, kde-format
+msgid "Secure POP3"
+msgstr "Xavfsiz POP3"
+
+#: core/types.cpp:114
+#, kde-format
+msgid "SMTP"
+msgstr "SMTP"
+
+#: core/types.cpp:116
+#, kde-format
+msgid "NFS"
+msgstr "NFS"
+
+#: core/types.cpp:118
+#, kde-format
+msgid "Samba"
+msgstr "Samba"
+
+#: core/types.cpp:120
+#, kde-format
+msgid "Secure Shell"
+msgstr "Xavfsiz qobiq (SSH)"
+
+#: core/types.cpp:122
+#, kde-format
+msgid "VNC"
+msgstr "VNC"
+
+#: core/types.cpp:124
+#, kde-format
+msgid "Zeroconf"
+msgstr "Zeroconf"
+
+#: core/types.cpp:126
+#, kde-format
+msgid "Telnet"
+msgstr "Telnet"
+
+#: core/types.cpp:128
+#, kde-format
+msgid "NTP"
+msgstr "NTP"
+
+#: core/types.cpp:130
+#, kde-format
+msgid "CUPS"
+msgstr "CUPS"
+
+#: ui/AdvancedRuleEdit.qml:31 ui/SimpleRuleEdit.qml:29
+#, kde-format
+msgid "Policy:"
+msgstr "Qoida:"
+
+#: ui/AdvancedRuleEdit.qml:42 ui/SimpleRuleEdit.qml:40
+#, kde-format
+msgid "Direction:"
+msgstr "Yönaliş:"
+
+#: ui/AdvancedRuleEdit.qml:45 ui/SimpleRuleEdit.qml:44
+#, kde-format
+msgid "Incoming"
+msgstr "Kiruvçi"
+
+#: ui/AdvancedRuleEdit.qml:51 ui/SimpleRuleEdit.qml:50
+#, kde-format
+msgid "Outgoing"
+msgstr "Çiquvçi"
+
+#: ui/AdvancedRuleEdit.qml:59
+#, kde-format
+msgid "IP Version:"
+msgstr "IP versiyasi:"
+
+#: ui/AdvancedRuleEdit.qml:62
+#, kde-format
+msgid "IPv4"
+msgstr "IPv4"
+
+#: ui/AdvancedRuleEdit.qml:67
+#, kde-format
+msgid "IPv6"
+msgstr "IPv6"
+
+#: ui/AdvancedRuleEdit.qml:74
+#, kde-format
+msgid "Source:"
+msgstr "Manba:"
+
+#: ui/AdvancedRuleEdit.qml:94
+#, kde-format
+msgid "Destination:"
+msgstr "Manzil:"
+
+#: ui/AdvancedRuleEdit.qml:114
+#, kde-format
+msgid "Protocol:"
+msgstr "Protokol:"
+
+#: ui/AdvancedRuleEdit.qml:125
+#, kde-format
+msgid "Interface:"
+msgstr "Interfeys:"
+
+#: ui/AdvancedRuleEdit.qml:137
+#, kde-format
+msgid "Logging:"
+msgstr "Jurnalga yoziş:"
+
+#: ui/AdvancedRuleEdit.qml:148
+#, kde-format
+msgctxt "@label:textbox User-supplied comment about this firewall rule"
+msgid "Comment:"
+msgstr "Izoh:"
+
+#: ui/AdvancedRuleEdit.qml:150
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Optional"
+msgstr "Ixtiyoriy"
+
+#: ui/ConnectionsView.qml:14
+#, kde-format
+msgid "Connections"
+msgstr "Ulanişlar"
+
+#: ui/ConnectionsView.qml:26
+#, kde-format
+msgid "There are currently no open connections"
+msgstr "Hozirda oçiq ulanişlar yöq"
+
+#: ui/ConnectionsView.qml:35
+#, kde-format
+msgid "Created a blacklist rule from this connection."
+msgstr "Uşbu ulanişdan qora röyxat qoidasi yaratildi."
+
+#: ui/ConnectionsView.qml:52
+#, kde-format
+msgid "could not find iproute2 or net-tools packages installed."
+msgstr "iproute2 yoki net-tools paketlari topilmadi."
+
+#: ui/IpTextField.qml:14
+#, kde-format
+msgid "Any IP address"
+msgstr "Har qanday IP manzil"
+
+#: ui/LogsView.qml:16
+#, kde-format
+msgid "Firewall Logs"
+msgstr "Fayrvoll jurnallari"
+
+#: ui/LogsView.qml:26
+#, kde-format
+msgid "There are currently no firewall log entries"
+msgstr "Hozirça heç qanday fayrvoll jurnali yozuvlari yöq"
+
+#: ui/LogsView.qml:37
+#, kde-format
+msgid "Created a blacklist rule from this log entry."
+msgstr "Uşbu jurnal yozuvidan qora röyxat qoidasi yaratildi."
+
+#: ui/main.qml:27
+#, kde-format
+msgid "Allow all connections"
+msgstr "Barça ulanişlarga ruxsat beriş"
+
+#: ui/main.qml:28
+#, kde-format
+msgid "Ignore"
+msgstr "Eʼtibor berilmasin"
+
+#: ui/main.qml:28
+#, kde-format
+msgid ""
+"Keeps the program waiting until the connection attempt times out, some short "
+"time later."
+msgstr ""
+"Qisqa vaqtdan söng ulanişga uriniş vaqti tugaguniga qadar dasturni kutiş "
+"holatida saqlaydi."
+
+#: ui/main.qml:29
+#, kde-format
+msgid "Produces an immediate and very informative 'Connection refused' message"
+msgstr ""
+"Darhol va juda tuşunarli 'Ulaniş rad etildi' (Connection refused) xabarini "
+"çiqaradi"
+
+#: ui/main.qml:37
+#, kde-format
+msgid "Add Rule…"
+msgstr "Qoida qöşiş…"
+
+#: ui/main.qml:45
+#, kde-format
+msgctxt "'view' is being used as a verb here"
+msgid "View Connections"
+msgstr "Ulanişlarni köriş"
+
+#: ui/main.qml:51
+#, kde-format
+msgctxt "'view' is being used as a verb here"
+msgid "View Logs"
+msgstr "Jurnallarni köriş"
+
+#: ui/main.qml:68
+#, kde-format
+msgid "Disabling…"
+msgstr "Öçirilmoqda…"
+
+#: ui/main.qml:68
+#, kde-format
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: ui/main.qml:70
+#, kde-format
+msgid "Enabling…"
+msgstr "Yoqilmoqda…"
+
+#: ui/main.qml:70
+#, kde-format
+msgid "Disabled"
+msgstr "Öçirilgan"
+
+#: ui/main.qml:95
+#, kde-format
+msgid "The firewall application, please install %1"
+msgstr "Fayrvoll ilovasi, iltimos %1 örnating"
+
+#: ui/main.qml:109
+#, kde-format
+msgid "Permission denied"
+msgstr "Ruxsat rad etildi"
+
+#: ui/main.qml:113
+#, kde-format
+msgid ""
+"You recently updated your kernel. Iptables is failing to initialize, please "
+"reboot."
+msgstr ""
+"Yaqinda yadroni yangiladingiz. Iptables işga tuşmayapti, qayta işga tuşiring."
+
+#: ui/main.qml:116
+#, kde-format
+msgid "Error enabling firewall: %1"
+msgstr "Fayrvollni yoqişda xatolik: %1"
+
+#: ui/main.qml:117
+#, kde-format
+msgid "Error disabling firewall: %1"
+msgstr "Fayrvollni öçirişda xatolik: %1"
+
+#: ui/main.qml:152
+#, kde-format
+msgid "Create A New Firewall Rule"
+msgstr "Yangi fayrvoll qoidasini yaratiş"
+
+#: ui/main.qml:152
+#, kde-format
+msgid "Edit Firewall Rule"
+msgstr "Fayrvoll qoidasini tahrirlaş"
+
+#: ui/main.qml:175 ui/main.qml:437
+#, kde-format
+msgid "Please restart plasma firewall, the backend disconnected."
+msgstr "Iltimos, Plasma fayrvollni qayta işga tuşiring, bekend uzildi."
+
+#: ui/main.qml:189 ui/ViewBase.qml:114
+#, kde-format
+msgid "Error creating rule: %1"
+msgstr "Qoida yaratişda xatolik: %1"
+
+#: ui/main.qml:191
+#, kde-format
+msgid "Error updating rule: %1"
+msgstr "Qoidani yangilaşda xatolik: %1"
+
+#: ui/main.qml:216
+#, kde-format
+msgid "Create"
+msgstr "Yaratiş"
+
+#: ui/main.qml:216
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: ui/main.qml:243
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Firewall type:"
+msgstr "Fayrvoll turi:"
+
+#: ui/main.qml:252
+#, kde-format
+msgctxt "@info"
+msgid "Firewall version: %1"
+msgstr "Fayrvoll versiyasi: %1"
+
+#: ui/main.qml:258
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Default Incoming Policy:"
+msgstr "Standart kiruvçi siyosat:"
+
+#: ui/main.qml:259
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Default Outgoing Policy:"
+msgstr "Standart çiquvçi siyosat:"
+
+#: ui/main.qml:295
+#, kde-format
+msgctxt "@info:status"
+msgid "Please restart plasma firewall, the backend disconnected."
+msgstr "Iltimos, Plasma fayrvollni qayta işga tuşiring, bekend uzildi."
+
+#: ui/main.qml:307
+#, kde-format
+msgctxt "@info:status"
+msgid "Error changing policy: %1"
+msgstr "Siyosatni özgartirişda xatolik: %1"
+
+#: ui/main.qml:427
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Edit Rule"
+msgstr "Qoidani tahrirlaş"
+
+#: ui/main.qml:448
+#, kde-format
+msgid "Error removing rule: %1"
+msgstr "Qoidani olib taşlaşda xatolik: %1"
+
+#: ui/main.qml:454
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove Rule"
+msgstr "Qoidani olib taşlaş"
+
+#: ui/main.qml:484
+#, kde-format
+msgid "Firewall is disabled"
+msgstr "Fayrvoll öçirilgan"
+
+#: ui/main.qml:484
+#, kde-format
+msgid "No firewall rules have been added"
+msgstr "Heç qanday fayrvoll qoidalari qöşilmagan"
+
+#: ui/main.qml:486
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Click the <interface>Add Rule…</interface> button to add one"
+msgstr "Qöşiş uçun <interface>Qoida qöşiş…</interface> tugmasini bosing"
+
+#: ui/main.qml:487
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Click switch above to enable it"
+msgstr "Uni yoqiş uçun yuqoridagi tugmaçani bosing"
+
+#: ui/main.qml:495
+#, kde-format
+msgid "Please install a firewall, such as ufw or firewalld"
+msgstr "Iltimos, ufw yoki firewalld kabi fayrvoll dasturini örnating"
+
+#: ui/PortTextField.qml:11
+#, kde-format
+msgid "Any Port"
+msgstr "Har qanday port"
+
+#: ui/RuleEdit.qml:38
+#, kde-format
+msgid "New Connections"
+msgstr "Yangi ulanişlar"
+
+#: ui/RuleEdit.qml:39
+#, kde-format
+msgid "All Packets"
+msgstr "Barça paketlar"
+
+#: ui/RuleEdit.qml:54 ui/RuleEdit.qml:61
+#, kde-format
+msgid "The default incoming policy is already '%1'."
+msgstr "Standart kiruvçi siyosat allaqaçon '%1'."
+
+#: ui/RuleEdit.qml:55 ui/RuleEdit.qml:62
+#, kde-format
+msgid "The default outgoing policy is already '%1'."
+msgstr "Standart çiquvçi siyosat allaqaçon '%1'."
+
+#: ui/RuleEdit.qml:72
+#, kde-format
+msgctxt "Advanced firewall rules"
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: ui/SimpleRuleEdit.qml:23
+#, kde-format
+msgid "Allow connections for:"
+msgstr "Quyidagilar uçun ulanişlarga ruxsat beriş:"
+
+#: ui/SimpleRuleEdit.qml:23
+#, kde-format
+msgid "Application:"
+msgstr "Ilova:"
+
+#: ui/ViewBase.qml:267
+#, kde-format
+msgid "Blacklist Connection"
+msgstr "Ulanişni qora röyxatga kiritiş"
