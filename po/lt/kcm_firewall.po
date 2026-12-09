@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 01:03+0000\n"
-"PO-Revision-Date: 2026-10-01 14:12+0300\n"
+"PO-Revision-Date: 2026-12-05 14:29+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -698,8 +698,7 @@ msgid "Save"
 msgstr "Įrašyti"
 
 #: ui/main.qml:243
-#, fuzzy, kde-format
-#| msgid "Firewall type:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Firewall type:"
 msgstr "Užkardos tipas:"
@@ -711,29 +710,25 @@ msgid "Firewall version: %1"
 msgstr "Užkardos versija: %1"
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Default Incoming Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
 msgstr "Numatytoji gaunamų politika:"
 
 #: ui/main.qml:259
-#, fuzzy, kde-format
-#| msgid "Default Outgoing Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
 msgstr "Numatytoji išsiunčiamų politika:"
 
 #: ui/main.qml:295
-#, fuzzy, kde-format
-#| msgid "Please restart plasma firewall, the backend disconnected."
+#, kde-format
 msgctxt "@info:status"
 msgid "Please restart plasma firewall, the backend disconnected."
 msgstr "Paleiskite Plasma užkardą iš naujo, vidinė pusė atsijungė."
 
 #: ui/main.qml:307
-#, fuzzy, kde-format
-#| msgid "Error changing policy: %1"
+#, kde-format
 msgctxt "@info:status"
 msgid "Error changing policy: %1"
 msgstr "Klaida keičiant politiką: %1"
