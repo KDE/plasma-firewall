@@ -237,7 +237,6 @@ KCMUtils.AbstractKCM {
         }
         Kirigami.Form {
             Layout.fillWidth: true
-            Layout.topMargin: -Kirigami.Units.largeSpacing // HACK compensate for huge Form margin in header
             Kirigami.FormGroup {
                 Kirigami.FormEntry {
                     title: i18nc("@label:listbox", "Firewall type:")
