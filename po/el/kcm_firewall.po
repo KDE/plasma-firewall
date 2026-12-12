@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:03+0000\n"
+"POT-Creation-Date: 2026-12-12 01:05+0000\n"
 "PO-Revision-Date: 2026-11-21 17:19+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -674,7 +674,7 @@ msgstr "Δημιουργία νέου κανόνα τείχους προστασ
 msgid "Edit Firewall Rule"
 msgstr "Επεξεργασία κανόνα τείχους προστασίας"
 
-#: ui/main.qml:175 ui/main.qml:437
+#: ui/main.qml:175 ui/main.qml:436
 #, kde-format
 msgid "Please restart plasma firewall, the backend disconnected."
 msgstr ""
@@ -701,34 +701,34 @@ msgstr "Δημιουργία"
 msgid "Save"
 msgstr "Αποθήκευση"
 
-#: ui/main.qml:243
+#: ui/main.qml:242
 #, fuzzy, kde-format
 #| msgid "Firewall type:"
 msgctxt "@label:listbox"
 msgid "Firewall type:"
 msgstr "Τύπος τείχους προστασίας:"
 
-#: ui/main.qml:252
+#: ui/main.qml:251
 #, kde-format
 msgctxt "@info"
 msgid "Firewall version: %1"
 msgstr "Έκδοση τείχους προστασίας: %1"
 
-#: ui/main.qml:258
+#: ui/main.qml:257
 #, fuzzy, kde-format
 #| msgid "Default Incoming Policy:"
 msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
 msgstr "Προεπιλεγμένη πολιτική εισερχομένων:"
 
-#: ui/main.qml:259
+#: ui/main.qml:258
 #, fuzzy, kde-format
 #| msgid "Default Outgoing Policy:"
 msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
 msgstr "Προεπιλεγμένη πολιτική εξερχομένων:"
 
-#: ui/main.qml:295
+#: ui/main.qml:294
 #, fuzzy, kde-format
 #| msgid "Please restart plasma firewall, the backend disconnected."
 msgctxt "@info:status"
@@ -737,41 +737,41 @@ msgstr ""
 "Η υπηρεσία υποστήριξης αποσυνδέθηκε. Επανεκκινήστε το Τείχος προστασίας του "
 "Plasma."
 
-#: ui/main.qml:307
+#: ui/main.qml:306
 #, fuzzy, kde-format
 #| msgid "Error changing policy: %1"
 msgctxt "@info:status"
 msgid "Error changing policy: %1"
 msgstr "Σφάλμα κατά την αλλαγή της πολιτικής: %1"
 
-#: ui/main.qml:427
+#: ui/main.qml:426
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit Rule"
 msgstr "Επεξεργασία κανόνα"
 
-#: ui/main.qml:448
+#: ui/main.qml:447
 #, kde-format
 msgid "Error removing rule: %1"
 msgstr "Σφάλμα κατά την αφαίρεση του κανόνα: %1"
 
-#: ui/main.qml:454
+#: ui/main.qml:453
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove Rule"
 msgstr "Αφαίρεση κανόνα"
 
-#: ui/main.qml:484
+#: ui/main.qml:483
 #, kde-format
 msgid "Firewall is disabled"
 msgstr "Το τείχος προστασίας είναι ανενεργό"
 
-#: ui/main.qml:484
+#: ui/main.qml:483
 #, kde-format
 msgid "No firewall rules have been added"
 msgstr "Δεν έχουν προστεθεί κανόνες στο τείχος προστασίας"
 
-#: ui/main.qml:486
+#: ui/main.qml:485
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Click the <interface>Add Rule…</interface> button to add one"
@@ -779,13 +779,13 @@ msgstr ""
 "Πατήστε το κουμπί <interface>Προσθήκη κανόνα…</interface> για να προσθέσετε "
 "έναν κανόνα"
 
-#: ui/main.qml:487
+#: ui/main.qml:486
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Click switch above to enable it"
 msgstr "Πατήστε τον παραπάνω διακόπτη για ενεργοποίηση"
 
-#: ui/main.qml:495
+#: ui/main.qml:494
 #, kde-format
 msgid "Please install a firewall, such as ufw or firewalld"
 msgstr "Εγκαταστήστε ένα τείχος προστασίας, όπως το ufw ή το firewalld"

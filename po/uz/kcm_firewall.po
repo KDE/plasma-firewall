@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:03+0000\n"
+"POT-Creation-Date: 2026-12-12 01:05+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -672,7 +672,7 @@ msgstr "Yangi fayrvoll qoidasini yaratiş"
 msgid "Edit Firewall Rule"
 msgstr "Fayrvoll qoidasini tahrirlaş"
 
-#: ui/main.qml:175 ui/main.qml:437
+#: ui/main.qml:175 ui/main.qml:436
 #, kde-format
 msgid "Please restart plasma firewall, the backend disconnected."
 msgstr "Iltimos, Plasma fayrvollni qayta işga tuşiring, bekend uzildi."
@@ -697,82 +697,82 @@ msgstr "Yaratiş"
 msgid "Save"
 msgstr "Saqlaş"
 
-#: ui/main.qml:243
+#: ui/main.qml:242
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Firewall type:"
 msgstr "Fayrvoll turi:"
 
-#: ui/main.qml:252
+#: ui/main.qml:251
 #, kde-format
 msgctxt "@info"
 msgid "Firewall version: %1"
 msgstr "Fayrvoll versiyasi: %1"
 
-#: ui/main.qml:258
+#: ui/main.qml:257
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
 msgstr "Standart kiruvçi siyosat:"
 
-#: ui/main.qml:259
+#: ui/main.qml:258
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
 msgstr "Standart çiquvçi siyosat:"
 
-#: ui/main.qml:295
+#: ui/main.qml:294
 #, kde-format
 msgctxt "@info:status"
 msgid "Please restart plasma firewall, the backend disconnected."
 msgstr "Iltimos, Plasma fayrvollni qayta işga tuşiring, bekend uzildi."
 
-#: ui/main.qml:307
+#: ui/main.qml:306
 #, kde-format
 msgctxt "@info:status"
 msgid "Error changing policy: %1"
 msgstr "Siyosatni özgartirişda xatolik: %1"
 
-#: ui/main.qml:427
+#: ui/main.qml:426
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit Rule"
 msgstr "Qoidani tahrirlaş"
 
-#: ui/main.qml:448
+#: ui/main.qml:447
 #, kde-format
 msgid "Error removing rule: %1"
 msgstr "Qoidani olib taşlaşda xatolik: %1"
 
-#: ui/main.qml:454
+#: ui/main.qml:453
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove Rule"
 msgstr "Qoidani olib taşlaş"
 
-#: ui/main.qml:484
+#: ui/main.qml:483
 #, kde-format
 msgid "Firewall is disabled"
 msgstr "Fayrvoll öçirilgan"
 
-#: ui/main.qml:484
+#: ui/main.qml:483
 #, kde-format
 msgid "No firewall rules have been added"
 msgstr "Heç qanday fayrvoll qoidalari qöşilmagan"
 
-#: ui/main.qml:486
+#: ui/main.qml:485
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Click the <interface>Add Rule…</interface> button to add one"
 msgstr "Qöşiş uçun <interface>Qoida qöşiş…</interface> tugmasini bosing"
 
-#: ui/main.qml:487
+#: ui/main.qml:486
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Click switch above to enable it"
 msgstr "Uni yoqiş uçun yuqoridagi tugmaçani bosing"
 
-#: ui/main.qml:495
+#: ui/main.qml:494
 #, kde-format
 msgid "Please install a firewall, such as ufw or firewalld"
 msgstr "Iltimos, ufw yoki firewalld kabi fayrvoll dasturini örnating"
