@@ -695,8 +695,7 @@ msgid "Save"
 msgstr "Uložiť"
 
 #: ui/main.qml:242
-#, fuzzy, kde-format
-#| msgid "Firewall type:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Firewall type:"
 msgstr "Stav firewallu:"
@@ -708,29 +707,25 @@ msgid "Firewall version: %1"
 msgstr "firewalld %1"
 
 #: ui/main.qml:257
-#, fuzzy, kde-format
-#| msgid "Default Incoming Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
 msgstr "Predvolené pravidlá pre prichádzajúce:"
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Default Outgoing Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
 msgstr "Predvolené pravidlá pre odchádzajúce:"
 
 #: ui/main.qml:294
-#, fuzzy, kde-format
-#| msgid "Please restart plasma firewall, the backend disconnected."
+#, kde-format
 msgctxt "@info:status"
 msgid "Please restart plasma firewall, the backend disconnected."
 msgstr "Prosím reštartujte Plasma firewall, backend sa odpojil."
 
 #: ui/main.qml:306
-#, fuzzy, kde-format
-#| msgid "Error changing policy: %1"
+#, kde-format
 msgctxt "@info:status"
 msgid "Error changing policy: %1"
 msgstr "Chyba pri zmene pravidiel: %1"
