@@ -194,7 +194,7 @@ void FirewalldJob::start()
 
 QString FirewalldJob::name() const
 {
-    return m_type == FirewalldJob::SAVEFIREWALLD ? i18n("firewalld saving") : i18n("firewalld %1").arg(QString(m_call));
+    return m_type == FirewalldJob::SAVEFIREWALLD ? i18n("firewalld saving") : i18n("firewalld %1", QString(m_call));
 }
 
 QStringList FirewalldJob::getServices() const
