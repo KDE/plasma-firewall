@@ -10,6 +10,8 @@
 
 #include "loglistmodel.h"
 #include "rulelistmodel.h"
+#include "zone.h"
+#include "zonelistmodel.h"
 
 #include "ifirewallclientbackend.h"
 
@@ -96,6 +98,150 @@ RuleListModel *FirewallClient::rulesModel() const
         return nullptr;
     }
     return m_currentBackend->rules();
+}
+
+ZoneListModel *FirewallClient::zonesModel() const
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->zones();
+}
+
+Zone *FirewallClient::zoneAt(int index)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->zoneAt(index);
+}
+
+KJob *FirewallClient::refreshZones()
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->refreshZones();
+}
+
+KJob *FirewallClient::addZone(const QString &name, const QString &description)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->addZone(name, description);
+}
+
+KJob *FirewallClient::removeZone(const QString &name)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->removeZone(name);
+}
+
+KJob *FirewallClient::setDefaultZone(const QString &name)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->setDefaultZone(name);
+}
+
+KJob *FirewallClient::setZoneTarget(const QString &zone, const QString &target)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->setZoneTarget(zone, target);
+}
+
+KJob *FirewallClient::setZoneDescription(const QString &zone, const QString &description)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->setZoneDescription(zone, description);
+}
+
+KJob *FirewallClient::addZoneService(const QString &zone, const QString &service)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->addZoneService(zone, service);
+}
+
+KJob *FirewallClient::removeZoneService(const QString &zone, const QString &service)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->removeZoneService(zone, service);
+}
+
+KJob *FirewallClient::addZonePort(const QString &zone, const QString &port, const QString &protocol)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->addZonePort(zone, port, protocol);
+}
+
+KJob *FirewallClient::removeZonePort(const QString &zone, const QString &port, const QString &protocol)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->removeZonePort(zone, port, protocol);
+}
+
+KJob *FirewallClient::addZoneProtocol(const QString &zone, const QString &protocol)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->addZoneProtocol(zone, protocol);
+}
+
+KJob *FirewallClient::removeZoneProtocol(const QString &zone, const QString &protocol)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->removeZoneProtocol(zone, protocol);
+}
+
+KJob *FirewallClient::addZoneInterface(const QString &zone, const QString &interface)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->addZoneInterface(zone, interface);
+}
+
+KJob *FirewallClient::removeZoneInterface(const QString &zone, const QString &interface)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->removeZoneInterface(zone, interface);
+}
+
+KJob *FirewallClient::addZoneSource(const QString &zone, const QString &source)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->addZoneSource(zone, source);
+}
+
+KJob *FirewallClient::removeZoneSource(const QString &zone, const QString &source)
+{
+    if (!m_currentBackend) {
+        return nullptr;
+    }
+    return m_currentBackend->removeZoneSource(zone, source);
 }
 
 Rule *FirewallClient::ruleAt(int index)
@@ -345,6 +491,7 @@ void FirewallClient::setBackend(const QStringList &backendList)
     connect(m_currentBackend, &IFirewallClientBackend::defaultOutgoingPolicyChanged, this, &FirewallClient::defaultOutgoingPolicyChanged);
     connect(m_currentBackend, &IFirewallClientBackend::logsAutoRefreshChanged, this, &FirewallClient::logsAutoRefreshChanged);
     connect(m_currentBackend, &IFirewallClientBackend::hasExecutableChanged, this, &FirewallClient::hasExecutableChanged);
+    connect(m_currentBackend, &IFirewallClientBackend::knownApplicationsChanged, this, &FirewallClient::knownApplicationsChanged);
     connect(m_currentBackend, &IFirewallClientBackend::showErrorMessage, this, &FirewallClient::showErrorMessage);
 }
 
@@ -370,6 +517,11 @@ bool FirewallClient::supportsRuleUpdate() const
         return false;
     }
     return m_currentBackend->supportsRuleUpdate();
+}
+
+bool FirewallClient::supportsZoneManagement() const
+{
+    return capabilities().testFlag(ZoneManagementCapability);
 }
 
 QStringList FirewallClient::knownApplications()

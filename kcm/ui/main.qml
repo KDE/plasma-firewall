@@ -53,6 +53,12 @@ KCMUtils.AbstractKCM {
             onTriggered: kcm.push("LogsView.qml")
         },
         Kirigami.Action {
+            visible: !kcm.client.busy && kcm.client.enabled && kcm.client.supportsZoneManagement
+            text: i18n("Manage Zones…")
+            icon.name: "security-high"
+            onTriggered: kcm.push("ZonesView.qml")
+        },
+        Kirigami.Action {
             text: enabledCheckBox.text
             checkable: true
             enabled: enabledCheckBox.enabled
@@ -496,6 +502,7 @@ KCMUtils.AbstractKCM {
         } else {
             // Initialize the client's status.
             kcm.client.refresh();
+            kcm.push("ZonesView.qml");
         }
     }
 }

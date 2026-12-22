@@ -18,6 +18,8 @@
 #include "core/ipvalidator.h"
 #include "core/loglistmodel.h"
 #include "core/rulelistmodel.h"
+#include "core/zone.h"
+#include "core/zonelistmodel.h"
 
 #include "backends/netstat/connectionsmodel.h"
 #include "backends/netstat/netstatclient.h"
@@ -31,6 +33,8 @@ KCMFirewall::KCMFirewall(QObject *parent, const KPluginMetaData &metaData)
     qmlRegisterAnonymousType<KJob>("org.kcm.firewall", 1);
     qmlRegisterType<RuleListModel>("org.kcm.firewall", 1, 0, "RuleListModel");
     qmlRegisterType<Rule>("org.kcm.firewall", 1, 0, "Rule");
+    qmlRegisterType<ZoneListModel>("org.kcm.firewall", 1, 0, "ZoneListModel");
+    qmlRegisterUncreatableType<Zone>("org.kcm.firewall", 1, 0, "Zone", "Zone is created by the firewall backend.");
     qmlRegisterUncreatableType<FirewallClient>("org.kcm.firewall", 1, 0, "FirewallClient", "FirewallClient is created by the KCM.");
     qmlRegisterUncreatableType<LogListModel>("org.kcm.firewall", 1, 0, "LogListModel", "Only created from the UfwClient.");
     qmlRegisterType<NetstatClient>("org.kcm.firewall", 1, 0, "NetstatClient");

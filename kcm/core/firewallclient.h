@@ -23,6 +23,9 @@ class RuleListModel;
 class LogListModel;
 class IFirewallClientBackend;
 class Rule;
+class Zone;
+class ZoneListModel;
+Q_DECLARE_OPAQUE_POINTER(ZoneListModel *)
 
 /* This class is the entry point of the Firewall KCM
  * It uses internal FirewallImplementations defined in
@@ -43,11 +46,13 @@ class KCM_FIREWALL_CORE_EXPORT FirewallClient : public QObject
     Q_PROPERTY(QString defaultOutgoingPolicy READ defaultOutgoingPolicy NOTIFY defaultOutgoingPolicyChanged)
     Q_PROPERTY(RuleListModel *rulesModel READ rulesModel CONSTANT)
     Q_PROPERTY(LogListModel *logsModel READ logsModel CONSTANT)
+    Q_PROPERTY(ZoneListModel *zonesModel READ zonesModel CONSTANT)
     Q_PROPERTY(bool logsAutoRefresh READ logsAutoRefresh WRITE setLogsAutoRefresh NOTIFY logsAutoRefreshChanged)
     Q_PROPERTY(bool hasExecutable READ hasExecutable NOTIFY hasExecutableChanged)
     Q_PROPERTY(Capabilities capabilities READ capabilities NOTIFY capabilitiesChanged)
     Q_PROPERTY(QString name READ name CONSTANT)
     Q_PROPERTY(bool supportsRuleUpdate READ supportsRuleUpdate CONSTANT)
+    Q_PROPERTY(bool supportsZoneManagement READ supportsZoneManagement CONSTANT)
 
 public:
     enum DefaultDataBehavior { DontReadDefaults, ReadDefaults };
@@ -67,6 +72,7 @@ public:
 
     RuleListModel *rulesModel() const;
     LogListModel *logsModel() const;
+    ZoneListModel *zonesModel() const;
 
     Q_INVOKABLE Rule *ruleAt(int index); // TODO move into the model?
     Q_INVOKABLE KJob *addRule(Rule *rule);
@@ -78,6 +84,25 @@ public:
     Q_INVOKABLE KJob *setDefaultIncomingPolicy(const QString &defaultIncomingPolicy);
     Q_INVOKABLE KJob *setDefaultOutgoingPolicy(const QString &defaultOutgoingPolicy);
     Q_INVOKABLE KJob *save();
+
+    Q_INVOKABLE Zone *zoneAt(int index);
+    Q_INVOKABLE KJob *refreshZones();
+    Q_INVOKABLE KJob *addZone(const QString &name, const QString &description = QString());
+    Q_INVOKABLE KJob *removeZone(const QString &name);
+    Q_INVOKABLE KJob *setDefaultZone(const QString &name);
+    Q_INVOKABLE KJob *setZoneTarget(const QString &zone, const QString &target);
+    Q_INVOKABLE KJob *setZoneDescription(const QString &zone, const QString &description);
+    Q_INVOKABLE KJob *addZoneService(const QString &zone, const QString &service);
+    Q_INVOKABLE KJob *removeZoneService(const QString &zone, const QString &service);
+    Q_INVOKABLE KJob *addZonePort(const QString &zone, const QString &port, const QString &protocol);
+    Q_INVOKABLE KJob *removeZonePort(const QString &zone, const QString &port, const QString &protocol);
+    Q_INVOKABLE KJob *addZoneProtocol(const QString &zone, const QString &protocol);
+    Q_INVOKABLE KJob *removeZoneProtocol(const QString &zone, const QString &protocol);
+    Q_INVOKABLE KJob *addZoneInterface(const QString &zone, const QString &interface);
+    Q_INVOKABLE KJob *removeZoneInterface(const QString &zone, const QString &interface);
+    Q_INVOKABLE KJob *addZoneSource(const QString &zone, const QString &source);
+    Q_INVOKABLE KJob *removeZoneSource(const QString &zone, const QString &source);
+
     /* Creates a new Rule and returns it to the Qml side, passing arguments based on the Connection Table. */
     Q_INVOKABLE Rule *createRuleFromConnection(const QString &protocol, const QString &localAddress, const QString &foreignAddres, const QString &status);
 
@@ -98,9 +123,11 @@ public:
     QString backend() const;
     bool logsAutoRefresh() const;
     bool supportsRuleUpdate() const;
+    bool supportsZoneManagement() const;
     enum Capability {
         None = 0x0,
         SaveCapability = 0x1,
+        ZoneManagementCapability = 0x2,
     };
 
     Q_ENUM(Capability)
@@ -116,6 +143,7 @@ Q_SIGNALS:
     void logsAutoRefreshChanged(bool logsAutoRefresh);
     void backendChanged(const QString &backend);
     void hasExecutableChanged(bool changed);
+    void knownApplicationsChanged();
     void capabilitiesChanged(const FirewallClient::Capabilities &capabilities);
     /**
      * Emitted when an error message should be displayed.

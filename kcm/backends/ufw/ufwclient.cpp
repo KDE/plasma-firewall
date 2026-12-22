@@ -720,6 +720,7 @@ void UfwClient::queryKnownApplications()
         if (job->error() == KJob::NoError) {
             m_knownApplications = job->data()["response"].toStringList();
             qCDebug(UFWClientDebug) << "Setting the known applications to" << m_knownApplications;
+            Q_EMIT knownApplicationsChanged();
         } else {
             qCDebug(UFWClientDebug) << "Job error: " << job->error();
         }

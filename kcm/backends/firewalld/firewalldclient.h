@@ -14,8 +14,11 @@
 #include <ifirewallclientbackend.h>
 #include <profile.h>
 
+class FirewalldZoneJob;
 class RuleListModel;
 class LogListModel;
+class Zone;
+class ZoneListModel;
 struct firewalld_reply;
 
 Q_DECLARE_LOGGING_CATEGORY(FirewallDClientDebug)
@@ -58,6 +61,24 @@ public:
 
     FirewallClient::Capabilities capabilities() const override;
     LogListModel *logs() override;
+    ZoneListModel *zones() const override;
+    Zone *zoneAt(int index) override;
+    KJob *refreshZones() override;
+    KJob *addZone(const QString &name, const QString &description) override;
+    KJob *removeZone(const QString &name) override;
+    KJob *setDefaultZone(const QString &name) override;
+    KJob *setZoneTarget(const QString &zone, const QString &target) override;
+    KJob *setZoneDescription(const QString &zone, const QString &description) override;
+    KJob *addZoneService(const QString &zone, const QString &service) override;
+    KJob *removeZoneService(const QString &zone, const QString &service) override;
+    KJob *addZonePort(const QString &zone, const QString &port, const QString &protocol) override;
+    KJob *removeZonePort(const QString &zone, const QString &port, const QString &protocol) override;
+    KJob *addZoneProtocol(const QString &zone, const QString &protocol) override;
+    KJob *removeZoneProtocol(const QString &zone, const QString &protocol) override;
+    KJob *addZoneInterface(const QString &zone, const QString &interface) override;
+    KJob *removeZoneInterface(const QString &zone, const QString &interface) override;
+    KJob *addZoneSource(const QString &zone, const QString &source) override;
+    KJob *removeZoneSource(const QString &zone, const QString &source) override;
     bool logsAutoRefresh() const override;
     void setLogsAutoRefresh(bool logsAutoRefresh) override;
     static IFirewallClientBackend *createMethod(FirewallClient *parent);
@@ -77,12 +98,14 @@ protected:
     void setProfile(Profile profile);
     void queryKnownApplications();
     void getDefaultIncomingPolicyFromDbus();
+    KJob *runZoneJob(FirewalldZoneJob *job, bool refreshRules);
 
 private:
     QString m_status;
     QStringList m_rawLogs;
     Profile m_currentProfile;
     RuleListModel *const m_rulesModel;
+    ZoneListModel *const m_zonesModel;
     LogListModel *m_logs = nullptr;
     QTimer m_logsRefreshTimer;
     bool m_logsAutoRefresh;

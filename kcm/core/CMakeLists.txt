@@ -22,6 +22,10 @@ set(core_files
     rulelistmodel.h
     types.cpp
     types.h
+    zone.cpp
+    zone.h
+    zonelistmodel.cpp
+    zonelistmodel.h
 )
 
 set(core_link_libraries

@@ -22,6 +22,8 @@ class LogListModel;
 class Rule;
 class RuleListModel;
 class FirewallClient;
+class Zone;
+class ZoneListModel;
 
 class KCM_FIREWALL_CORE_EXPORT IFirewallClientBackend : public QObject
 {
@@ -72,6 +74,25 @@ public:
     virtual QString defaultOutgoingPolicy() const = 0;
     virtual LogListModel *logs() = 0;
 
+    virtual ZoneListModel *zones() const;
+    virtual Zone *zoneAt(int index);
+    virtual KJob *refreshZones();
+    virtual KJob *addZone(const QString &name, const QString &description);
+    virtual KJob *removeZone(const QString &name);
+    virtual KJob *setDefaultZone(const QString &name);
+    virtual KJob *setZoneTarget(const QString &zone, const QString &target);
+    virtual KJob *setZoneDescription(const QString &zone, const QString &description);
+    virtual KJob *addZoneService(const QString &zone, const QString &service);
+    virtual KJob *removeZoneService(const QString &zone, const QString &service);
+    virtual KJob *addZonePort(const QString &zone, const QString &port, const QString &protocol);
+    virtual KJob *removeZonePort(const QString &zone, const QString &port, const QString &protocol);
+    virtual KJob *addZoneProtocol(const QString &zone, const QString &protocol);
+    virtual KJob *removeZoneProtocol(const QString &zone, const QString &protocol);
+    virtual KJob *addZoneInterface(const QString &zone, const QString &interface);
+    virtual KJob *removeZoneInterface(const QString &zone, const QString &interface);
+    virtual KJob *addZoneSource(const QString &zone, const QString &source);
+    virtual KJob *removeZoneSource(const QString &zone, const QString &source);
+
     /* TODO: Move it away from here. This asks the
      * Logs model to refresh after a few seconds
      */
@@ -100,6 +121,7 @@ Q_SIGNALS:
     void logsAutoRefreshChanged(bool logsAutoRefresh);
     // Is this even used?
     void hasExecutableChanged(bool changed);
+    void knownApplicationsChanged();
 
     // TODO is this needed?
     void showErrorMessage(const QString &message);

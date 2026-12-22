@@ -17,10 +17,12 @@
 #include <loglistmodel.h>
 #include <rulelistmodel.h>
 #include <systemdjob.h>
+#include <zonelistmodel.h>
 
 #include "firewalldclient.h"
 #include "firewalldjob.h"
 #include "firewalldlogmodel.h"
+#include "firewalldzonejob.h"
 #include "queryrulesfirewalldjob.h"
 
 #include "dbustypes.h"
@@ -31,6 +33,7 @@ Q_LOGGING_CATEGORY(FirewallDClientDebug, "firewalld.client")
 FirewalldClient::FirewalldClient(QObject *parent, const QVariantList &args)
     : IFirewallClientBackend(parent, args)
     , m_rulesModel(new RuleListModel(this))
+    , m_zonesModel(new ZoneListModel(this))
     , m_logsAutoRefresh(false)
 {
     queryExecutable("firewalld");
@@ -452,6 +455,169 @@ LogListModel *FirewalldClient::logs()
     return m_logs;
 }
 
+ZoneListModel *FirewalldClient::zones() const
+{
+    return m_zonesModel;
+}
+
+Zone *FirewalldClient::zoneAt(int index)
+{
+    return m_zonesModel->zoneAt(index);
+}
+
+KJob *FirewalldClient::runZoneJob(FirewalldZoneJob *job, bool refreshRules)
+{
+    connect(job, &KJob::result, this, [this, job, refreshRules] {
+        if (job->error()) {
+            qCDebug(FirewallDClientDebug) << "Zone job error: " << job->errorString() << job->error();
+            return;
+        }
+        refreshZones();
+        if (refreshRules) {
+            queryStatus(FirewallClient::DefaultDataBehavior::ReadDefaults, FirewallClient::ProfilesBehavior::DontListenProfiles);
+        }
+    });
+    job->start();
+    return job;
+}
+
+KJob *FirewalldClient::refreshZones()
+{
+    auto *job = new FirewalldZoneJob(FirewalldZoneJob::QueryZones);
+    connect(job, &KJob::result, this, [this, job] {
+        if (job->error()) {
+            qCDebug(FirewallDClientDebug) << "Query zones job error: " << job->error() << job->errorString();
+            return;
+        }
+        m_zonesModel->setZones(job->zones());
+        if (m_knownApplications.isEmpty()) {
+            queryKnownApplications();
+        }
+    });
+    job->start();
+    return job;
+}
+
+KJob *FirewalldClient::addZone(const QString &name, const QString &description)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::AddZone, name, description), false);
+}
+
+KJob *FirewalldClient::removeZone(const QString &name)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::RemoveZone, name), true);
+}
+
+KJob *FirewalldClient::setDefaultZone(const QString &name)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::SetDefaultZone, name), true);
+}
+
+KJob *FirewalldClient::setZoneTarget(const QString &zone, const QString &target)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::SetZoneTarget, zone, target), true);
+}
+
+KJob *FirewalldClient::setZoneDescription(const QString &zone, const QString &description)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::SetZoneDescription, zone, description), false);
+}
+
+KJob *FirewalldClient::addZoneService(const QString &zone, const QString &service)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::ModifyZone, QString(), QString(), "addService", {zone, service, 0}), true);
+}
+
+KJob *FirewalldClient::removeZoneService(const QString &zone, const QString &service)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::ModifyZone, QString(), QString(), "removeService", {zone, service}), true);
+}
+
+KJob *FirewalldClient::addZonePort(const QString &zone, const QString &port, const QString &protocol)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::ModifyZone, QString(), QString(), "addPort", {zone, port, protocol, 0}), true);
+}
+
+KJob *FirewalldClient::removeZonePort(const QString &zone, const QString &port, const QString &protocol)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::ModifyZone, QString(), QString(), "removePort", {zone, port, protocol}), true);
+}
+
+KJob *FirewalldClient::addZoneProtocol(const QString &zone, const QString &protocol)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::ModifyZone, QString(), QString(), "addProtocol", {zone, protocol, 0}), true);
+}
+
+KJob *FirewalldClient::removeZoneProtocol(const QString &zone, const QString &protocol)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::ModifyZone, QString(), QString(), "removeProtocol", {zone, protocol}), true);
+}
+
+KJob *FirewalldClient::addZoneInterface(const QString &zone, const QString &interface)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::ModifyZone, QString(), QString(), "addInterface", {zone, interface}), true);
+}
+
+KJob *FirewalldClient::removeZoneInterface(const QString &zone, const QString &interface)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::ModifyZone, QString(), QString(), "removeInterface", {zone, interface}), true);
+}
+
+KJob *FirewalldClient::addZoneSource(const QString &zone, const QString &source)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::ModifyZone, QString(), QString(), "addSource", {zone, source}), true);
+}
+
+KJob *FirewalldClient::removeZoneSource(const QString &zone, const QString &source)
+{
+    if (!isCurrentlyLoaded()) {
+        return nullptr;
+    }
+    return runZoneJob(new FirewalldZoneJob(FirewalldZoneJob::ModifyZone, QString(), QString(), "removeSource", {zone, source}), true);
+}
+
 QList<Rule *> FirewalldClient::extractRulesFromResponse(const QStringList &reply) const
 {
     QList<Rule *> simple_rules;
@@ -574,7 +740,7 @@ void FirewalldClient::setProfile(Profile profile)
 
 FirewallClient::Capabilities FirewalldClient::capabilities() const
 {
-    return FirewallClient::SaveCapability;
+    return FirewallClient::SaveCapability | FirewallClient::ZoneManagementCapability;
 };
 
 QStringList FirewalldClient::knownProtocols()
@@ -627,6 +793,7 @@ void FirewalldClient::queryKnownApplications()
             return;
         }
         m_knownApplications = job->getServices();
+        Q_EMIT knownApplicationsChanged();
     });
     job->start();
 }

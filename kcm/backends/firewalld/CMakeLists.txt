@@ -9,6 +9,8 @@ set(firewalld_backend_SRCS
     firewalldjob.h
     firewalldlogmodel.cpp
     firewalldlogmodel.h
+    firewalldzonejob.cpp
+    firewalldzonejob.h
     queryrulesfirewalldjob.cpp
     queryrulesfirewalldjob.h
 )
