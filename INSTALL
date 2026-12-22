@@ -1,10 +1,9 @@
 # SPDX-License-Identifier: BSD-3-Clause
 # SPDX-FileCopyrightText: 2020 Tomaz Canabrava <tcanabrava@kde.org>
 
-# (0) Minimum Requirements (tested, but might be lower)
-- Qt               >= 5.10.0
-- KDE Workspace    >= 5.8.0
-- Plasma Framework >= 5.32
+# (0) Requirements
+- Qt and KDE Frameworks development packages
+- Basic build tools (cmake, make)
 
 cd /path/to/src-dir/
 mkdir build
