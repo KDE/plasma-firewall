@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-firewall package.
 #
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:05+0000\n"
-"PO-Revision-Date: 2026-11-11 15:41+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -31,12 +32,12 @@ msgstr "toms.trasuns@posteo.net"
 #: backends/firewalld/firewalldclient.cpp:609 backends/ufw/ufwclient.cpp:701
 #, kde-format
 msgid "Error fetching information from the firewall."
-msgstr "Kļūda, iegūstot informāciju no ugunsmūra"
+msgstr "Kļūda, iegūstot informāciju no ugunsmūra."
 
 #: backends/firewalld/firewalldjob.cpp:173
 #, kde-format
 msgid "firewalld saving (runtime to permanent)"
-msgstr "„firewalld“ saglabā (no tikai šajā sesijā uz pastāvīgi)"
+msgstr "„firewalld“ saglabā (no izpildlaika uz pastāvīgo)"
 
 #: backends/firewalld/firewalldjob.cpp:197
 #, kde-format
@@ -51,7 +52,7 @@ msgstr "firewalld %1"
 #: backends/firewalld/queryrulesfirewalldjob.cpp:50
 #, kde-format
 msgid "firewalld listing rules and services"
-msgstr "„firewalld“ uzskaita noteikumus un servisus"
+msgstr "„firewalld“ uzskaita noteikumus un pakalpojumus"
 
 #: backends/netstat/connectionsmodel.cpp:97 core/loglistmodel.cpp:96
 #, kde-format
@@ -69,7 +70,7 @@ msgstr "Lokālā adrese"
 #, kde-format
 msgctxt "@title:column"
 msgid "Foreign address"
-msgstr "Ārēja adrese"
+msgstr "Ārējā adrese"
 
 #: backends/netstat/connectionsmodel.cpp:103
 #, kde-format
@@ -215,7 +216,7 @@ msgstr "%1, izmantojot %2"
 #: core/rule.cpp:74 core/rule.cpp:164 core/rule.cpp:170
 #, kde-format
 msgid "Anywhere"
-msgstr "jebkur"
+msgstr "Jebkur"
 
 #: core/rule.cpp:95 core/rule.cpp:108 core/rule.cpp:125
 #, kde-format
@@ -250,7 +251,7 @@ msgstr "IP"
 #, kde-format
 msgctxt "@title:column"
 msgid "Logging"
-msgstr "Reģistrēšana žurnālā"
+msgstr "Žurnalēšana"
 
 #: core/rulelistmodel.cpp:99
 #, kde-format
@@ -267,7 +268,7 @@ msgstr "Rediģēt"
 #: core/systemdjob.cpp:51
 #, kde-format
 msgid "Invalid Call"
-msgstr "Nederīgs zvans"
+msgstr "Nederīgs izsaukums"
 
 #: core/types.cpp:19
 #, kde-format
@@ -502,7 +503,7 @@ msgstr "Avots:"
 #: ui/AdvancedRuleEdit.qml:94
 #, kde-format
 msgid "Destination:"
-msgstr "Galamērķis"
+msgstr "Galamērķis:"
 
 #: ui/AdvancedRuleEdit.qml:114
 #, kde-format
@@ -517,7 +518,7 @@ msgstr "Saskarne:"
 #: ui/AdvancedRuleEdit.qml:137
 #, kde-format
 msgid "Logging:"
-msgstr "Reģistrēšana žurnālā:"
+msgstr "Žurnalēšana:"
 
 #: ui/AdvancedRuleEdit.qml:148
 #, kde-format
@@ -544,7 +545,7 @@ msgstr "Šobrīd nav neviena atvērta savienojuma"
 #: ui/ConnectionsView.qml:35
 #, kde-format
 msgid "Created a blacklist rule from this connection."
-msgstr "Izveidot noteikumu melno sarakstu šim savienojumam."
+msgstr "No šī savienojuma izveidots melnā saraksta noteikums."
 
 #: ui/ConnectionsView.qml:52
 #, kde-format
@@ -569,12 +570,12 @@ msgstr "Šobrīd nav nekādu ugunsmūra žurnāla ierakstu"
 #: ui/LogsView.qml:37
 #, kde-format
 msgid "Created a blacklist rule from this log entry."
-msgstr "Izveidot melnā saraksta noteikumu šim žurnāla ierakstam."
+msgstr "No šī žurnāla ieraksta izveidots melnā saraksta noteikums."
 
 #: ui/main.qml:27
 #, kde-format
 msgid "Allow all connections"
-msgstr "Atļaut visus savienojumus."
+msgstr "Atļaut visus savienojumus"
 
 #: ui/main.qml:28
 #, kde-format
@@ -587,12 +588,13 @@ msgid ""
 "Keeps the program waiting until the connection attempt times out, some short "
 "time later."
 msgstr ""
-"Liek programmai gaidīt līdz beidzas pieslēgšanās mēģinājumu, pēc kāda brīža."
+"Liek programmai gaidīt, līdz pēc neilga laika beidzas savienojuma mēģinājuma "
+"noildze."
 
 #: ui/main.qml:29
 #, kde-format
 msgid "Produces an immediate and very informative 'Connection refused' message"
-msgstr "Izveido tūlītēju un informatīvu „Savienojums liegts“ ziņojumu"
+msgstr "Izveido tūlītēju un ļoti informatīvu ziņojumu „Connection refused“"
 
 #: ui/main.qml:37
 #, kde-format
@@ -609,7 +611,7 @@ msgstr "Skatīt savienojumus"
 #, kde-format
 msgctxt "'view' is being used as a verb here"
 msgid "View Logs"
-msgstr "Skatīt žurnāla ierakstus"
+msgstr "Skatīt žurnālus"
 
 #: ui/main.qml:68
 #, kde-format
@@ -634,7 +636,7 @@ msgstr "Izslēgts"
 #: ui/main.qml:95
 #, kde-format
 msgid "The firewall application, please install %1"
-msgstr "Ugunsmūra programma, instalējiet „%1“"
+msgstr "Ugunsmūra programma — lūdzu, instalējiet %1"
 
 #: ui/main.qml:109
 #, kde-format
@@ -647,8 +649,8 @@ msgid ""
 "You recently updated your kernel. Iptables is failing to initialize, please "
 "reboot."
 msgstr ""
-"Jūs nesen atjauninājāt sistēmas kodolu. „Iptables“ neizdodas palaisties. "
-"Pārstartējiet sistēmu."
+"Jūs nesen atjauninājāt sistēmas kodolu. „Iptables“ neizdodas inicializēt — "
+"pārstartējiet sistēmu."
 
 #: ui/main.qml:116
 #, kde-format
@@ -673,7 +675,7 @@ msgstr "Rediģēt ugunsmūra noteikumu"
 #: ui/main.qml:175 ui/main.qml:436
 #, kde-format
 msgid "Please restart plasma firewall, the backend disconnected."
-msgstr "Pārstartējiet „Plasma Firewall“, aizmugursistēma ir atvienota."
+msgstr "Pārstartējiet „Plasma Firewall“ — aizmugursistēma ir atvienojusies."
 
 #: ui/main.qml:189 ui/ViewBase.qml:114
 #, kde-format
@@ -696,8 +698,7 @@ msgid "Save"
 msgstr "Saglabāt"
 
 #: ui/main.qml:242
-#, fuzzy, kde-format
-#| msgid "Firewall type:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Firewall type:"
 msgstr "Ugunsmūra tips:"
@@ -709,29 +710,25 @@ msgid "Firewall version: %1"
 msgstr "Ugunsmūra versija: %1"
 
 #: ui/main.qml:257
-#, fuzzy, kde-format
-#| msgid "Default Incoming Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Incoming Policy:"
-msgstr "Noklusējuma ienākošo politika:"
+msgstr "Noklusējuma ienākošo savienojumu politika:"
 
 #: ui/main.qml:258
-#, fuzzy, kde-format
-#| msgid "Default Outgoing Policy:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Default Outgoing Policy:"
-msgstr "Noklusējuma izejošo politika:"
+msgstr "Noklusējuma izejošo savienojumu politika:"
 
 #: ui/main.qml:294
-#, fuzzy, kde-format
-#| msgid "Please restart plasma firewall, the backend disconnected."
+#, kde-format
 msgctxt "@info:status"
 msgid "Please restart plasma firewall, the backend disconnected."
-msgstr "Pārstartējiet „Plasma Firewall“, aizmugursistēma ir atvienota."
+msgstr "Pārstartējiet „Plasma Firewall“ — aizmugursistēma ir atvienojusies."
 
 #: ui/main.qml:306
-#, fuzzy, kde-format
-#| msgid "Error changing policy: %1"
+#, kde-format
 msgctxt "@info:status"
 msgid "Error changing policy: %1"
 msgstr "Kļūda, mainot politiku: %1"
@@ -768,19 +765,19 @@ msgstr "Nav pievienots neviens ugunsmūra noteikums"
 msgctxt "@info"
 msgid "Click the <interface>Add Rule…</interface> button to add one"
 msgstr ""
-"Spiediet uz <interface>Pievienot noteikumu…</interface> pogas, lai kādu "
+"Noklikšķiniet uz pogas <interface>Pievienot noteikumu…</interface>, lai to "
 "pievienotu"
 
 #: ui/main.qml:486
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Click switch above to enable it"
-msgstr "Spiediet uz slēdža augstāk, lai to ieslēgtu"
+msgstr "Noklikšķiniet uz slēdža augstāk, lai to ieslēgtu"
 
 #: ui/main.qml:494
 #, kde-format
 msgid "Please install a firewall, such as ufw or firewalld"
-msgstr "Ieinstalējiet ugunsmūri, piemēram, „ufw“ vai „firewalld“"
+msgstr "Instalējiet ugunsmūri, piemēram, „ufw“ vai „firewalld“"
 
 #: ui/PortTextField.qml:11
 #, kde-format
@@ -790,7 +787,7 @@ msgstr "Jebkurš ports"
 #: ui/RuleEdit.qml:38
 #, kde-format
 msgid "New Connections"
-msgstr "Jauns savienojums"
+msgstr "Jauni savienojumi"
 
 #: ui/RuleEdit.qml:39
 #, kde-format
@@ -811,7 +808,7 @@ msgstr "Noklusējuma izejošo savienojumu politika jau ir „%1“."
 #, kde-format
 msgctxt "Advanced firewall rules"
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: ui/SimpleRuleEdit.qml:23
 #, kde-format
@@ -826,4 +823,4 @@ msgstr "Programma:"
 #: ui/ViewBase.qml:267
 #, kde-format
 msgid "Blacklist Connection"
-msgstr "Ievietot savienojumu melnajā sarakstā"
+msgstr "Pievienot savienojumu melnajam sarakstam"
