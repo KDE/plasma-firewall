@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 03:24+0000\n"
+"POT-Creation-Date: 2026-12-26 03:51+0000\n"
 "PO-Revision-Date: 2026-02-12 10:27+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -109,32 +109,32 @@ msgstr "מבוסס"
 msgid "Listening"
 msgstr "מאזין"
 
-#: backends/ufw/helper/helper.cpp:213
+#: backends/ufw/helper/helper.cpp:222
 #, kde-format
 msgid "Invalid arguments passed to the profile"
 msgstr "הועברו ארגומנטים שגויים לפרופיל"
 
-#: backends/ufw/helper/helper.cpp:243
+#: backends/ufw/helper/helper.cpp:252
 #, kde-format
 msgid "Error saving the profile."
 msgstr "שגיאה בשמירת הפרופיל."
 
-#: backends/ufw/helper/helper.cpp:267
+#: backends/ufw/helper/helper.cpp:276
 #, kde-format
 msgid "Invalid arguments passed to delete profile"
 msgstr "הועברו ארגומנטים שגויים למחיקת פרופיל"
 
-#: backends/ufw/helper/helper.cpp:274
+#: backends/ufw/helper/helper.cpp:283
 #, kde-format
 msgid "Could not remove the profile from disk."
 msgstr "לא ניתן להסיר את הפרופיל מהכונן."
 
-#: backends/ufw/helper/helper.cpp:289
+#: backends/ufw/helper/helper.cpp:298
 #, kde-format
 msgid "Invalid argument passed to add Rules"
 msgstr "ארגומנט שגוי הועבר להוספת כללים"
 
-#: backends/ufw/helper/helper.cpp:361
+#: backends/ufw/helper/helper.cpp:370
 #, kde-format
 msgid "An error occurred in command '%1': %2"
 msgstr "אירעה שגיאה בפקודה ‚%1’: %2"

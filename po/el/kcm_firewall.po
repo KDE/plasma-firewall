@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 03:24+0000\n"
+"POT-Creation-Date: 2026-12-26 03:51+0000\n"
 "PO-Revision-Date: 2026-11-21 17:19+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -108,32 +108,32 @@ msgstr "Συνδεδεμένη"
 msgid "Listening"
 msgstr "Σε αναμονή συνδέσεων"
 
-#: backends/ufw/helper/helper.cpp:213
+#: backends/ufw/helper/helper.cpp:222
 #, kde-format
 msgid "Invalid arguments passed to the profile"
 msgstr "Δόθηκαν μη έγκυρα ορίσματα για το προφίλ"
 
-#: backends/ufw/helper/helper.cpp:243
+#: backends/ufw/helper/helper.cpp:252
 #, kde-format
 msgid "Error saving the profile."
 msgstr "Σφάλμα κατά την αποθήκευση του προφίλ."
 
-#: backends/ufw/helper/helper.cpp:267
+#: backends/ufw/helper/helper.cpp:276
 #, kde-format
 msgid "Invalid arguments passed to delete profile"
 msgstr "Δόθηκαν μη έγκυρα ορίσματα για τη διαγραφή του προφίλ"
 
-#: backends/ufw/helper/helper.cpp:274
+#: backends/ufw/helper/helper.cpp:283
 #, kde-format
 msgid "Could not remove the profile from disk."
 msgstr "Αδυναμία αφαίρεσης του προφίλ από τον δίσκο."
 
-#: backends/ufw/helper/helper.cpp:289
+#: backends/ufw/helper/helper.cpp:298
 #, kde-format
 msgid "Invalid argument passed to add Rules"
 msgstr "Δόθηκε μη έγκυρο όρισμα για την προσθήκη κανόνων"
 
-#: backends/ufw/helper/helper.cpp:361
+#: backends/ufw/helper/helper.cpp:370
 #, kde-format
 msgid "An error occurred in command '%1': %2"
 msgstr "Παρουσιάστηκε σφάλμα στην εντολή «%1»: %2"

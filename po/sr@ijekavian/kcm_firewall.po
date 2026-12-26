@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 03:24+0000\n"
+"POT-Creation-Date: 2026-12-26 03:51+0000\n"
 "PO-Revision-Date: 2026-10-04 12:24+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -108,32 +108,32 @@ msgstr "успостављено"
 msgid "Listening"
 msgstr "слуша"
 
-#: backends/ufw/helper/helper.cpp:213
+#: backends/ufw/helper/helper.cpp:222
 #, kde-format
 msgid "Invalid arguments passed to the profile"
 msgstr "Профилу су прослијеђени лоши аргументи"
 
-#: backends/ufw/helper/helper.cpp:243
+#: backends/ufw/helper/helper.cpp:252
 #, kde-format
 msgid "Error saving the profile."
 msgstr "Грешка при уписивању профила."
 
-#: backends/ufw/helper/helper.cpp:267
+#: backends/ufw/helper/helper.cpp:276
 #, kde-format
 msgid "Invalid arguments passed to delete profile"
 msgstr "Лоши аргументи прослијеђени за брисање профила"
 
-#: backends/ufw/helper/helper.cpp:274
+#: backends/ufw/helper/helper.cpp:283
 #, kde-format
 msgid "Could not remove the profile from disk."
 msgstr "Не могу да уклоним профил са диска."
 
-#: backends/ufw/helper/helper.cpp:289
+#: backends/ufw/helper/helper.cpp:298
 #, kde-format
 msgid "Invalid argument passed to add Rules"
 msgstr "Лош аргумент прослијеђен за додавање правила"
 
-#: backends/ufw/helper/helper.cpp:361
+#: backends/ufw/helper/helper.cpp:370
 #, kde-format
 msgid "An error occurred in command '%1': %2"
 msgstr "Грешка у наредби „%1“: %2"

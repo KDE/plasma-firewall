@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 03:24+0000\n"
+"POT-Creation-Date: 2026-12-26 03:51+0000\n"
 "PO-Revision-Date: 2025-01-19 13:45+0100\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -108,32 +108,32 @@ msgstr "Estabelecida"
 msgid "Listening"
 msgstr "Escoitando"
 
-#: backends/ufw/helper/helper.cpp:213
+#: backends/ufw/helper/helper.cpp:222
 #, kde-format
 msgid "Invalid arguments passed to the profile"
 msgstr "Pasáronse argumentos non válidos ao perfil."
 
-#: backends/ufw/helper/helper.cpp:243
+#: backends/ufw/helper/helper.cpp:252
 #, kde-format
 msgid "Error saving the profile."
 msgstr "Produciuse un erro ao gardar o perfil."
 
-#: backends/ufw/helper/helper.cpp:267
+#: backends/ufw/helper/helper.cpp:276
 #, kde-format
 msgid "Invalid arguments passed to delete profile"
 msgstr "Pasáronse argumentos non válidos para eliminar o perfil."
 
-#: backends/ufw/helper/helper.cpp:274
+#: backends/ufw/helper/helper.cpp:283
 #, kde-format
 msgid "Could not remove the profile from disk."
 msgstr "Non foi posíbel eliminar o perfil do disco."
 
-#: backends/ufw/helper/helper.cpp:289
+#: backends/ufw/helper/helper.cpp:298
 #, kde-format
 msgid "Invalid argument passed to add Rules"
 msgstr "Pasouse un argumento non válido para engadir regras."
 
-#: backends/ufw/helper/helper.cpp:361
+#: backends/ufw/helper/helper.cpp:370
 #, kde-format
 msgid "An error occurred in command '%1': %2"
 msgstr "Produciuse un erro na orde «%1»: %2"

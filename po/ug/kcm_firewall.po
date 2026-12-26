@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-firewall\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 03:24+0000\n"
+"POT-Creation-Date: 2026-12-26 03:51+0000\n"
 "PO-Revision-Date: 2026-07-22 17:04-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -109,32 +109,32 @@ msgstr "تۇرغۇزۇلدى"
 msgid "Listening"
 msgstr "تىڭشاۋاتىدۇ"
 
-#: backends/ufw/helper/helper.cpp:213
+#: backends/ufw/helper/helper.cpp:222
 #, kde-format
 msgid "Invalid arguments passed to the profile"
 msgstr "سەپلىمە ھۆججەتكە ئىناۋەتسىز ئۆزگەرگۈچى بېرىلگەن"
 
-#: backends/ufw/helper/helper.cpp:243
+#: backends/ufw/helper/helper.cpp:252
 #, kde-format
 msgid "Error saving the profile."
 msgstr "سەپلىمە ھۆججەتنى ساقلاۋاتقاندا خاتالىق كۆرۈلدى."
 
-#: backends/ufw/helper/helper.cpp:267
+#: backends/ufw/helper/helper.cpp:276
 #, kde-format
 msgid "Invalid arguments passed to delete profile"
 msgstr "سەپلىمە ھۆججەت ئۆچۈرىدىغان ئۆزگەرگۈچى ئىناۋەتسىز"
 
-#: backends/ufw/helper/helper.cpp:274
+#: backends/ufw/helper/helper.cpp:283
 #, kde-format
 msgid "Could not remove the profile from disk."
 msgstr "سەپلىمە ھۆججەتنى دىسكىدىن چىقىرىۋېتەلمەيدۇ."
 
-#: backends/ufw/helper/helper.cpp:289
+#: backends/ufw/helper/helper.cpp:298
 #, kde-format
 msgid "Invalid argument passed to add Rules"
 msgstr "قائىدە قوش ئۆزگەرگۈچىسى ئىناۋەتسىز"
 
-#: backends/ufw/helper/helper.cpp:361
+#: backends/ufw/helper/helper.cpp:370
 #, kde-format
 msgid "An error occurred in command '%1': %2"
 msgstr "«%1» بۇيرۇقىدا خاتالىق كۆرۈلدى: %2"
