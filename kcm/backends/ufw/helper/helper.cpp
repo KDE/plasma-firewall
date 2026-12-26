@@ -49,6 +49,15 @@ void checkFolder()
     }
 }
 
+// A profile name is turned into a file name inside KCM_UFW_DIR. Anything that is not
+// a single, plain path component is invalid, so that a crafted name (e.g. "../../etc/cron.d/x")
+// cannot make this root helper write or delete files outside that directory.
+bool isInvalidProfileName(const QString &name)
+{
+    return name.isEmpty() || name == QLatin1String(".") || name == QLatin1String("..") || name.contains(QLatin1Char('/')) || name.contains(QLatin1Char('\\'))
+        || name.contains(QLatin1Char('\0'));
+}
+
 } // namespace
 
 namespace UFW
@@ -228,7 +237,7 @@ ActionReply Helper::saveProfile(const QVariantMap &args, const QString &cmd)
         reply.addData("profiles", QDir(KCM_UFW_DIR).entryList({"*" + PROFILE_EXTENSION}));
     };
 
-    if (name.isEmpty() || xml.isEmpty()) {
+    if (isInvalidProfileName(name) || xml.isEmpty()) {
         reply = ActionReply::HelperErrorReply(STATUS_INVALID_ARGUMENTS);
         prepareData();
         return reply;
@@ -262,7 +271,7 @@ ActionReply Helper::deleteProfile(const QVariantMap &args, const QString &cmd)
         reply.addData(QStringLiteral("profiles"), QDir(KCM_UFW_DIR).entryList({"*" + PROFILE_EXTENSION}));
     };
 
-    if (name.isEmpty()) {
+    if (isInvalidProfileName(name)) {
         reply = ActionReply::HelperErrorReply(STATUS_INVALID_ARGUMENTS);
         reply.setErrorDescription(i18n("Invalid arguments passed to delete profile"));
         prepareData();
